@@ -1,0 +1,1443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PAC Exam 3 &mdash; Study Guide</title>
+<meta name="description" content="Politics and American Culture, Exam 3: Wilson chapters 14 and 16&ndash;20 (the presidency, the judiciary, social welfare, economic policy, foreign policy, American democracy). The professor's study guide with answers and practice.">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PAC Exam 3">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PAC Exam 3 &mdash; Study Guide">
+<meta property="og:description" content="The presidency, the judiciary, social welfare, economic policy, foreign policy, American democracy.">
+<meta property="og:url" content="https://daniel-projectt.github.io/pac-exam3/">
+<meta property="og:image" content="https://daniel-projectt.github.io/pac-exam3/preview.png">
+<style>
+:root{
+  --bg:#f5f1e8;
+  --surface:#fffdf7;
+  --surface-2:#faf6ec;
+  --ink:#1d1b17;
+  --ink-soft:#4b463d;
+  --muted:#8c8475;
+  --line:#e2dac8;
+  --line-strong:#cabfa8;
+  --gold:#9a7a44;
+  --gold-soft:#c6a469;
+  --ok:#3c6a51;
+  --ok-bg:#e8f0ea;
+  --bad:#9c3a2d;
+  --bad-bg:#f8e7e4;
+  --shadow:0 1px 2px rgba(29,27,23,.05), 0 10px 28px rgba(29,27,23,.05);
+  --serif:"Palatino Linotype","Book Antiqua",Palatino,Cambria,"Times New Roman",serif;
+  --greek:"Palatino Linotype",Cambria,"Times New Roman","Gentium Plus",serif;
+  --sans:Optima,Candara,"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--serif);
+  font-size:17px;line-height:1.6;
+  color:var(--ink);
+  background-color:var(--bg);
+  background-image:radial-gradient(900px 520px at 50% -8%,#fffdf7 0%,rgba(255,253,247,0) 72%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+.gk{font-family:var(--greek)}
+
+/* ---------- engraved side rails ---------- */
+/* Slim by default (phones): a ruled margin with one diamond.
+   Wider screens grow it into the flourish from the masthead, turned on its side. */
+.rail{position:fixed;top:0;bottom:0;width:22px;display:none;flex-direction:column;align-items:center;justify-content:center;color:var(--gold-soft);pointer-events:none;z-index:0}
+.rail.left{left:0}
+.rail.right{right:0;transform:scaleX(-1)}
+.rail .stem{flex:1 1 auto;width:1px;min-height:24px;background:linear-gradient(to bottom,transparent,currentColor 20%,currentColor 80%,transparent);opacity:.42}
+.rail .bead{flex:0 0 auto;width:6px;height:6px;background:currentColor;transform:rotate(45deg);opacity:.7;margin:10px 0}
+.rail .vine{display:none;flex:0 1 auto;width:34px;height:250px;min-height:120px;opacity:.7}
+.rail .bead.bot{display:none}
+@media (min-height:520px){ .rail{display:flex} }
+@media (min-width:1180px) and (min-height:560px){
+  .rail{width:62px}
+  .rail .vine,.rail .bead.bot{display:block}
+  .rail .vine{margin:0}
+  .rail .vine{flex:0 1 auto}
+}
+@media (min-width:1380px){ .rail{width:84px} .rail .vine{width:46px;height:330px} }
+@media (min-width:1600px){ .rail{width:104px} .rail .vine{width:56px;height:410px} }
+
+/* ---------- masthead ---------- */
+header{text-align:center;padding-block:44px 4px}
+.eyebrow{font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
+h1{font-weight:400;font-size:clamp(32px,6.2vw,54px);line-height:1.08;margin:0;letter-spacing:.005em}
+.sub{margin:12px 0 0;color:var(--muted);font-style:italic;font-size:16px}
+.orn{color:var(--gold-soft);display:block;margin:16px auto 0;width:min(320px,82%);height:auto}
+.h2{font-weight:400;font-size:23px;text-align:center;margin:36px 0 6px;letter-spacing:.01em}
+.h2 + .lead{margin-top:0}
+.lead{text-align:center;font-style:italic;color:var(--muted);font-size:15px;max-width:640px;margin:0 auto 18px;line-height:1.55}
+.divider{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold-soft);margin:6px auto 18px;max-width:220px}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:currentColor;opacity:.6}
+.divider span{font-size:8px}
+
+/* ---------- topics + modes ---------- */
+.topics{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin:26px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:5px 0}
+.topic-btn{font-family:var(--sans);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;padding:13px 18px;background:none;border:0;color:var(--muted);cursor:pointer;border-radius:2px;transition:color .18s,box-shadow .18s;min-height:44px}
+.topic-btn:hover{color:var(--ink)}
+.topic-btn[aria-selected="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--gold)}
+.intro{text-align:center;font-style:italic;color:var(--muted);margin:24px auto 0;max-width:640px;font-size:15.5px;line-height:1.55}
+.modes{display:flex;justify-content:center;margin:18px 0 22px}
+.hint{text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var(--muted);margin:-6px 0 18px;line-height:1.6}
+.topic[hidden],.panel[hidden]{display:none}
+
+/* ---------- generic controls ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:center;margin:0 0 22px}
+.toolbar.tight{margin:14px 0 0}
+.btn{font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:11px 17px;min-height:42px;background:var(--surface);border:1px solid var(--line-strong);border-radius:2px;color:var(--ink-soft);cursor:pointer;transition:.18s}
+.btn:hover{border-color:var(--gold);color:var(--gold)}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:#f7f3ea}
+.btn.primary:hover{background:var(--gold);border-color:var(--gold);color:#fffdf7}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line-strong);border-radius:2px;overflow:hidden;background:var(--surface)}
+.seg button{font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;min-height:40px;background:none;border:0;border-right:1px solid var(--line);color:var(--muted);cursor:pointer;transition:.18s}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--surface-2);color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}
+.seg button:hover{color:var(--ink)}
+.label{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+button:focus-visible,.tile:focus-visible,.answer:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.spk{background:none;border:0;color:var(--line-strong);cursor:pointer;padding:6px;line-height:0;border-radius:50%;transition:.18s;vertical-align:middle}
+.spk:hover{color:var(--gold);background:var(--surface-2)}
+
+/* ---------- engraved bits ---------- */
+.engraved{color:#fffdf5;-webkit-text-stroke:.6px rgba(150,118,64,.7);text-shadow:-1px -1px 0 #fff,2px 3px 5px rgba(96,78,48,.28)}
+.card-corners{position:relative}
+.card-corners .c{position:absolute;width:42px;height:42px;color:var(--gold-soft);opacity:.85;pointer-events:none}
+.c.tl{top:6px;left:6px}.c.tr{top:6px;right:6px;transform:scaleX(-1)}.c.bl{bottom:6px;left:6px;transform:scaleY(-1)}.c.br{bottom:6px;right:6px;transform:scale(-1)}
+
+/* ---------- review grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(184px,1fr));gap:14px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:20px 14px 16px;text-align:center;box-shadow:var(--shadow)}
+.card.masked{cursor:pointer}
+.card .num{position:absolute;top:9px;left:12px;font-family:var(--sans);font-size:10px;letter-spacing:.12em;color:var(--muted)}
+.card .spk{position:absolute;top:5px;right:6px}
+.glyphs{font-family:var(--greek);font-size:46px;line-height:1.15;letter-spacing:.04em}
+.glyphs .lo,.lo{color:var(--gold)}
+.name{font-family:var(--sans);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:10px}
+.tr{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin-top:3px}
+.sound{font-style:italic;font-size:14.5px;color:var(--ink-soft);margin-top:7px;line-height:1.4}
+.veil{filter:blur(9px);transition:filter .25s;user-select:none}
+.veil.shown{filter:none}
+.note{text-align:center;font-style:italic;color:var(--muted);font-size:14.5px;margin:22px auto 0;max-width:640px;line-height:1.55}
+
+/* ---------- flashcards ---------- */
+.flashWrap{max-width:470px;margin:0 auto}
+.flash{perspective:1400px;height:350px;cursor:pointer}
+.flashInner{position:relative;width:100%;height:100%;transition:transform .55s cubic-bezier(.4,.1,.2,1);transform-style:preserve-3d}
+.flash.flipped .flashInner{transform:rotateY(180deg)}
+.flash.noanim .flashInner{transition:none}   /* snap back to the front, so the next card's back never shows mid-turn */
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 34px;overflow:auto;text-align:center}
+.face.back{transform:rotateY(180deg);background:var(--surface-2)}
+.face .big{font-family:var(--greek);font-size:clamp(66px,15vw,104px);line-height:1;letter-spacing:.03em}
+.face .mid{font-family:var(--sans);font-size:clamp(22px,5.5vw,34px);letter-spacing:.14em;text-transform:uppercase}
+.face .hint{font-family:var(--sans);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:16px 0 0}
+.face .bname{font-family:var(--sans);font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;margin-top:12px}
+.face .btr{font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin-top:5px}
+.face .bsound{font-style:italic;font-size:15px;margin-top:9px;color:var(--ink-soft);line-height:1.45}
+.face .forms{font-family:var(--greek);font-size:21px;margin-top:10px;color:var(--gold);line-height:1.4}
+.progress{height:2px;background:var(--line);margin:18px 0 10px;border-radius:2px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.counter{text-align:center;font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin:0}
+
+/* ---------- match ---------- */
+.matchGrid{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;align-items:start}
+.col h3{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:0 0 12px;text-align:center}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(66px,1fr));gap:9px}
+.tile{aspect-ratio:1;display:grid;place-items:center;font-family:var(--greek);font-size:31px;background:var(--surface);border:1px solid var(--line);border-radius:3px;cursor:pointer;color:var(--ink);transition:.16s;box-shadow:var(--shadow)}
+.tile:hover{border-color:var(--gold-soft)}
+.tiles.wide{grid-template-columns:repeat(auto-fill,minmax(126px,1fr))}
+.tiles.wide .tile{aspect-ratio:auto;min-height:58px;padding:10px 8px;font-family:var(--sans);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;text-align:center;line-height:1.35}
+.tiles.wide.sound .tile{font-family:var(--serif);font-size:14px;letter-spacing:0;text-transform:none;font-style:italic}
+.tile.sel{border-color:var(--gold);box-shadow:0 0 0 2px rgba(154,122,68,.22)}
+.tile.done{opacity:.3;pointer-events:none;border-style:dashed;color:var(--ok);border-color:var(--ok)}
+.tile.bad{animation:shake .36s;border-color:var(--bad);color:var(--bad);background:var(--bad-bg)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+.scoreline{text-align:center;font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+.scoreline b{color:var(--ink);font-weight:400}
+.banner{text-align:center;background:var(--ok-bg);border:1px solid #cbdcd0;color:var(--ok);border-radius:3px;padding:14px;margin:0 0 20px;font-style:italic}
+
+/* ---------- quiz / practice ---------- */
+.quizWrap{max-width:680px;margin:0 auto}
+.dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:24px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--line-strong);transition:.2s}
+.dots i.on{background:var(--gold);transform:scale(1.35)}
+.dots i.ok{background:var(--ok)}
+.dots i.no{background:var(--bad)}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:34px 30px 30px}
+.qnum{font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);text-align:center}
+.qtext{text-align:center;font-size:20px;margin:12px auto 0;line-height:1.45;max-width:520px}
+.qglyph{font-family:var(--greek);text-align:center;font-size:82px;line-height:1.15;margin:12px 0 0;letter-spacing:.04em}
+.qglyph.word{font-size:58px}
+.qglyph.ink{color:var(--ink)}
+.meaning{text-align:center;font-style:italic;color:var(--muted);margin:4px 0 16px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:24px}
+.opt{position:relative;font-family:var(--serif);font-size:16.5px;background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:16px 14px 14px;min-height:54px;cursor:pointer;color:var(--ink);transition:.16s;text-align:center;line-height:1.35}
+.opt:hover:not(:disabled){border-color:var(--gold-soft);background:#fff}
+.opt.glyph{font-family:var(--greek);font-size:36px;line-height:1.25;padding:14px 10px}
+.opt .k{position:absolute;top:6px;left:9px;font-family:var(--sans);font-size:9.5px;letter-spacing:.1em;color:var(--muted);font-style:normal}
+.opt.correct{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad);color:var(--bad)}
+.opt:disabled{cursor:default}
+.feedback{text-align:center;margin-top:20px;font-style:italic;color:var(--ink-soft);min-height:26px;line-height:1.5}
+.qfoot{display:flex;justify-content:center;margin-top:16px}
+.answer{display:block;width:100%;font-family:var(--greek);font-size:24px;padding:12px 14px;border:1px solid var(--line-strong);border-radius:3px;background:#fff;text-align:center;color:var(--ink)}
+.answer::placeholder{font-family:var(--serif);font-style:italic;font-size:16px;color:#b5ad9c}
+.answer.ok{border-color:var(--ok);background:var(--ok-bg)}
+.answer.bad{border-color:var(--bad);background:var(--bad-bg)}
+.keys{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+.keys .ins{font-family:var(--greek);font-size:18px;text-transform:none;letter-spacing:0;padding:8px 16px}
+.rh{margin-top:16px;text-align:left;background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:12px 16px}
+.rh ul{margin:6px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-soft)}
+.rh li{margin:4px 0;line-height:1.45}
+.result{text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:40px 26px 34px}
+.result .big{font-size:60px;line-height:1;color:var(--gold)}
+.result .rsub{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+.result .verdict{font-style:italic;color:var(--ink-soft);margin-top:14px}
+.misslist{margin:26px auto 0;max-width:470px;text-align:left;border-top:1px solid var(--line)}
+.misslist > div{display:flex;gap:14px;align-items:baseline;padding:10px 2px;border-bottom:1px solid var(--line)}
+.misslist .g{font-family:var(--greek);font-size:24px;min-width:74px;letter-spacing:.03em}
+.misslist .t{font-size:14.5px;color:var(--ink-soft);font-style:italic;line-height:1.45}
+.misslist .t b{font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:400;color:var(--ink);display:block;font-style:normal}
+
+/* ---------- tables, rule cards, chips ---------- */
+.tblwrap{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.tbl{width:100%;min-width:560px;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.tbl th{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:400;padding:12px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.tbl td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15.5px;line-height:1.5}
+.tbl tr:last-child td{border-bottom:0}
+.tbl .gk{font-size:27px;line-height:1.2;white-space:nowrap}
+.tbl .gk.sm{font-size:21px}
+.tbl .gk.forms{white-space:normal;line-height:1.5}
+.tbl .gk.forms i{font-style:normal;display:inline-block;min-width:1.9em}
+.tbl .it{font-style:italic;color:var(--ink-soft)}
+.tbl .mn{font-size:14.5px;color:var(--ink-soft);max-width:300px}
+.tbl .kw{font-family:var(--sans);font-size:12px;letter-spacing:.06em;color:var(--gold)}
+.tbl .cs{font-family:var(--sans);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.rule{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:18px 20px;box-shadow:var(--shadow)}
+.rule h4{font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px;font-weight:400}
+.rule p{margin:0;font-size:15px;line-height:1.5}
+.rule .ex{font-style:italic;color:var(--muted);font-size:14.5px;margin-top:6px;line-height:1.55}
+.rule .ex .gk{font-style:normal;color:var(--ink);font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:8px 13px;font-size:14.5px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip .gk{font-size:21px;color:var(--ink);margin-right:8px}
+.chip .tl{font-family:var(--sans);letter-spacing:.06em;color:var(--gold);margin-right:6px}
+.chip .gk .lo{color:var(--gold)}
+
+/* ---------- vocabulary ---------- */
+.tbl .rk{font-family:var(--sans);font-size:10.5px;letter-spacing:.12em;color:var(--muted);width:1%;padding-top:17px}
+.tbl.vocab .kw,.tbl.vocab .it,.tbl.vocab .mn{padding-top:16px}
+#vListSeg button{min-width:42px}
+.tbl tr.masked{cursor:pointer}
+.face .big.vword{font-size:clamp(42px,10.5vw,66px);line-height:1.15}
+.face .mid.vmean{font-size:clamp(19px,4.6vw,27px);line-height:1.35}
+.face .bname.vgloss{font-size:14px;line-height:1.5}
+.tiles.words,.tiles.glosses,.tiles.translits{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
+.tiles.words .tile,.tiles.glosses .tile,.tiles.translits .tile{aspect-ratio:auto;min-height:60px;padding:10px 8px;text-align:center;line-height:1.3}
+.tiles.words .tile{font-family:var(--greek);font-size:23px}
+.tiles.glosses .tile{font-family:var(--serif);font-size:14.5px;font-style:italic}
+.tiles.translits .tile{font-family:var(--sans);font-size:14px;letter-spacing:.06em}
+
+footer{text-align:center;padding:46px 20px 56px;color:var(--muted);font-size:13px;font-style:italic}
+footer .keys{font-family:var(--sans);font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-style:normal;margin-top:12px;color:var(--muted);display:block}
+kbd{font-family:var(--sans);font-size:10px;border:1px solid var(--line-strong);border-bottom-width:2px;border-radius:3px;padding:1px 5px;background:var(--surface);color:var(--ink-soft)}
+
+/* below this width the page fills the screen, so make room for the rails */
+@media (max-width:1100px){ .wrap{padding:0 34px} }
+@media (max-width:640px){
+  body{font-size:16px}
+  .matchGrid{grid-template-columns:1fr;gap:26px}
+  .opts{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(146px,1fr))}
+  .flash{height:330px}
+  .qcard{padding:30px 18px 24px}
+  .card-corners .c{width:32px;height:32px}
+  .topic-btn{padding:12px 12px;font-size:11px}
+}
+@media print{
+  body{background:#fff;background-image:none}
+  .topics,.modes,.toolbar,.spk,footer,.orn,.hint,.intro,.rail{display:none!important}
+  .wrap{padding:0}
+  .card{break-inside:avoid;box-shadow:none}
+  .grid{grid-template-columns:repeat(4,1fr);gap:8px}
+  .veil{filter:none!important}
+  header{padding-block:0 10px}
+}
+
+/* ================= additions for the PAC study guide (on top of the Greek base) ================= */
+.emblem{display:block;width:66px;height:66px;margin:0 auto 14px;color:var(--gold-soft)}
+.topic-btn{padding:13px 13px}
+.ask{text-align:center;font-style:italic;color:var(--muted);font-size:14.5px;margin:14px auto 0;max-width:620px;line-height:1.5}
+.knowline{text-align:center;margin:0 0 12px}
+.know{display:inline-block;font-family:var(--sans);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;padding:3px 9px;background:var(--surface)}
+.who{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--muted);margin-top:4px}
+
+/* tables */
+.tbl td.head{font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap;vertical-align:top}
+.tbl td ul{margin:0;padding-left:16px}
+.tbl td li{margin:3px 0}
+.tbl .sm{font-size:14px}
+.tbl.n0{min-width:0}
+.tbl.amend td{font-size:14px;padding:8px 12px}
+.tbl.amend td.y{white-space:nowrap;font-family:var(--sans);font-size:10.5px;letter-spacing:.1em;color:var(--gold);padding-top:11px}
+
+/* the four types of politics, as a 2 x 2 */
+.matrix{display:grid;grid-template-columns:26px 1fr 1fr;gap:10px;margin:16px 0 4px;align-items:stretch}
+.mx-h{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);text-align:center;padding-bottom:2px;align-self:end}
+.mx-v{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;align-self:center;justify-self:center}
+.mx-c{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;font-size:14.5px;line-height:1.5;box-shadow:var(--shadow)}
+.mx-c h4{font-family:var(--serif);font-weight:400;font-size:19px;margin:0 0 6px}
+.mx-c i{display:block;color:var(--muted);margin-top:6px}
+.mx-c .lab{display:none}
+@media (max-width:640px){ .matrix{grid-template-columns:1fr} .mx-h,.mx-v,.mx-corner{display:none} .mx-c .lab{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 6px} }
+
+/* timeline */
+.tl{position:relative;margin:0 auto;max-width:760px;padding-left:8px}
+.tl::before{content:"";position:absolute;left:96px;top:6px;bottom:6px;width:1px;background:var(--gold-soft);opacity:.7}
+.tl .ev{display:grid;grid-template-columns:78px 1fr;gap:26px;padding:9px 0;position:relative}
+.tl .ev::before{content:"";position:absolute;left:92px;top:19px;width:7px;height:7px;background:var(--gold-soft);transform:rotate(45deg)}
+.tl .ev.big::before{background:var(--gold);width:9px;height:9px;left:91px;top:18px}
+.tl .y{font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;color:var(--gold);text-align:right;padding-top:5px;font-variant-numeric:tabular-nums}
+.tl .t{font-size:15.5px;line-height:1.45}
+.tl .t b{font-weight:400;color:var(--ink)}
+.tl .t span{display:block;color:var(--ink-soft);font-size:14px;margin-top:2px}
+.tl .era{grid-column:1/-1;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:14px 0 2px 104px}
+@media (max-width:640px){ .tl::before{left:64px} .tl .ev{grid-template-columns:52px 1fr;gap:18px} .tl .ev::before{left:60px} .tl .ev.big::before{left:59px} .tl .era{margin-left:72px} }
+
+/* notes */
+.secnav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 22px}
+.secnav a{font-family:var(--sans);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:7px 11px;border:1px solid var(--line);border-radius:2px;background:var(--surface)}
+.secnav a:hover{color:var(--gold);border-color:var(--gold-soft)}
+.note-sec{max-width:760px;margin:0 auto 34px}
+.note-sec h2{font-family:var(--serif);font-weight:400;font-size:24px;text-align:center;margin:0 0 4px}
+.note-sec h3{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:22px 0 8px}
+.note-sec p{margin:0 0 8px;font-size:15.5px;line-height:1.6}
+.note-sec ul,.note-sec ol{margin:4px 0 10px;padding-left:20px;font-size:15px;line-height:1.55;color:var(--ink)}
+.note-sec li{margin:4px 0}
+.note-sec .chips{margin:8px 0 12px}
+.quote{margin:12px 0;padding:12px 16px;border-left:2px solid var(--gold-soft);background:var(--surface);font-size:14.5px;line-height:1.55;color:var(--ink-soft);font-style:italic}
+.quote small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.08em;color:var(--muted);font-style:normal;margin-top:5px}
+.boxrow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;box-shadow:var(--shadow)}
+.box h4{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.box ul{margin:0;padding-left:18px;font-size:14.5px}
+.box p{margin:0 0 8px;font-size:14.5px;line-height:1.5}
+.exam-tip{background:var(--surface-2);border:1px solid var(--line);border-radius:3px;padding:12px 16px;margin:14px 0;font-size:14.5px;line-height:1.55}
+.exam-tip b{font-family:var(--sans);font-weight:400;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:4px}
+@media (max-width:640px){ .boxrow{grid-template-columns:1fr} }
+
+/* class by date */
+.log{max-width:780px;margin:0 auto}
+.logday{display:grid;grid-template-columns:118px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.logday:last-child{border-bottom:1px solid var(--line)}
+.logday .d{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);padding-top:5px;line-height:1.5}
+.logday .d span{display:block;color:var(--muted);letter-spacing:.12em;font-size:9.5px;margin-top:3px}
+.logday h3{font-family:var(--serif);font-weight:400;font-size:20px;margin:0 0 6px;line-height:1.3}
+.logday ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.5;color:var(--ink-soft)}
+.logday li{margin:3px 0}
+@media (max-width:640px){ .logday{grid-template-columns:1fr;gap:6px} }
+
+/* scripture */
+.verses{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.verse{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:16px 18px;box-shadow:var(--shadow)}
+.verse .ref{font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.verse p{font-style:italic;margin:6px 0 0;font-size:15px;line-height:1.5}
+.verse small{display:block;color:var(--muted);font-size:12.5px;margin-top:8px;line-height:1.45}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+
+/* the paper */
+.practice{max-width:760px;margin:0 auto}
+.checks{margin:16px 0 0;display:grid;gap:6px}
+.checks label{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:1.45;cursor:pointer}
+.checks input{margin-top:4px;accent-color:var(--gold)}
+.checks label.done{color:var(--muted);text-decoration:line-through}
+.asklist{margin:0;padding-left:18px;font-size:15px;line-height:1.55}
+.asklist li{margin:6px 0}
+.asklist b{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-right:6px}
+
+/* quiz extras */
+.opt.tf{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.opts.two{grid-template-columns:1fr 1fr}
+.qtag{display:inline-block;font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;padding:2px 7px;margin:0 2px 8px}
+.qtag.real{color:var(--muted);border-color:var(--line-strong)}
+.setup{max-width:600px;margin:0 auto;text-align:center}
+.setup .row{margin:12px 0}
+.misslist .g{font-family:var(--serif);font-size:15px;min-width:0;flex:1;letter-spacing:0}
+.misslist > div{flex-direction:column;gap:4px}
+.misslist .t{font-style:normal}
+
+/* "name them" questions: pick several, then check */
+.opt.pick{cursor:pointer}
+.opt.pick.sel{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);background:var(--surface)}
+.opt.pick.sel .k{color:var(--gold)}
+.opt.missedone{border-style:dashed;border-color:var(--ok);color:var(--ok);background:var(--surface)}
+.qfoot{gap:12px;align-items:center;flex-wrap:wrap}
+.qfoot .picked{font-family:var(--sans);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+details.namelist{background:var(--surface);border:1px solid var(--line);border-radius:3px;margin:0 0 8px;box-shadow:var(--shadow)}
+details.namelist summary{cursor:pointer;list-style:none;padding:13px 16px;font-family:var(--serif);font-size:17.5px;line-height:1.35;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+details.namelist summary::-webkit-details-marker{display:none}
+details.namelist summary::before{content:"\25B8";font-size:11px;color:var(--gold);display:inline-block;transition:transform .2s}
+details.namelist[open] summary::before{transform:rotate(90deg)}
+details.namelist summary .nb{font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line-strong);border-radius:2px;padding:1px 6px;margin-left:auto}
+details.namelist ol{margin:0;padding:0 18px 14px 44px;font-size:15px;line-height:1.55}
+.box.next{border-color:var(--gold-soft)}
+
+/* text tiles for Match */
+.tiles.text{grid-template-columns:1fr;gap:8px}
+.tiles.text .tile{aspect-ratio:auto;display:block;min-height:48px;padding:11px 14px;font-family:var(--serif);font-size:15px;line-height:1.4;text-align:left}
+.tiles.text.names .tile{font-size:16.5px}
+.flash{height:420px}
+.face .bsound{font-size:15px;line-height:1.55}
+@media (max-width:640px){ .flash{height:440px} }
+
+/* guide */
+.gtop{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:860px;margin:0 auto 26px}
+.gtop .box ul{margin:0;line-height:1.5}
+.gtop .box li{margin:4px 0}
+.virt{text-align:center;font-style:italic;color:var(--muted);margin:10px 0 0!important}
+.record .rec-btns{display:flex;gap:6px;flex-wrap:wrap}
+.record .btn{padding:8px 11px;min-height:34px;font-size:10px}
+.gprog{max-width:820px;margin:0 auto 22px;text-align:center}
+.gprog .count{font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.gprog .bar{height:3px;background:var(--line);margin:8px auto 0;max-width:420px;overflow:hidden;border-radius:2px}
+.gprog .bar i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.gsec{max-width:820px;margin:0 auto 26px}
+.gsec h2{font-family:var(--serif);font-weight:400;font-size:22px;text-align:center;margin:0 0 4px}
+.gitem{display:grid;grid-template-columns:auto 1fr auto;gap:12px 16px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;margin:0 0 8px;box-shadow:var(--shadow)}
+.gitem input{margin-top:5px;width:17px;height:17px;accent-color:var(--gold);cursor:pointer}
+.gitem .gt{font-family:var(--serif);font-size:18px;line-height:1.3}
+.gitem .gt .nb{font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-soft);border-radius:2px;padding:1px 6px;margin-left:8px;vertical-align:middle}
+.gitem .gs{font-size:14.5px;color:var(--ink-soft);margin-top:6px;line-height:1.5}
+.gitem.ok{background:var(--surface-2)}
+.gitem.ok .gt{color:var(--muted)}
+.gitem .btn{white-space:nowrap}
+.flashhit{outline:2px solid var(--gold);outline-offset:3px;transition:outline-color 1.2s}
+@media (max-width:640px){ .gtop{grid-template-columns:1fr} .gitem{grid-template-columns:auto 1fr} .gitem .btn{grid-column:2;justify-self:start} }
+
+@media print{
+  .secnav,.gitem .btn,.gitem input,.gprog .bar,.record .rec-btns,.emblem{display:none!important}
+  .gitem{grid-template-columns:1fr;box-shadow:none;break-inside:avoid;padding:8px 10px}
+  .gitem.ok{background:none}
+}
+
+/* exam setup: six question types sit in a tidy 3×2 grid (2×3 on phones) instead of wrapping with a gap */
+#mxT{display:grid;grid-template-columns:repeat(3,1fr)}
+#mxT button{border-bottom:1px solid var(--line)}
+#mxT button:nth-child(3n){border-right:0}
+#mxT button:nth-last-child(-n+3){border-bottom:0}
+@media (max-width:640px){
+  #mxT{grid-template-columns:repeat(2,1fr)}
+  #mxT button:nth-child(3n){border-right:1px solid var(--line)}
+  #mxT button:nth-child(2n){border-right:0}
+  #mxT button:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  #mxT button:nth-last-child(-n+2){border-bottom:0}
+}
+
+/* the most testable lines: a soft gold highlighter stroke, not a loud yellow */
+mark.key{background:linear-gradient(transparent 58%, rgba(198,164,105,.42) 58%, rgba(198,164,105,.42) 92%, transparent 92%);color:inherit;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead-in{font-style:italic;color:var(--muted);margin:0 0 10px}
+ol.toplist{margin:0;padding-left:22px}
+/* Exam 2 tab */
+.box.e2c{margin:0 0 12px}
+.box.e2c h4 span{letter-spacing:.08em;color:var(--muted)}
+.box.e2c p{margin:0 0 6px;font-size:15.5px;line-height:1.55}
+.box.e2c p.ex{color:var(--muted);font-size:14.5px;margin:0}
+details.e2r summary{font-size:16px;display:block;padding-left:34px;text-indent:-18px}
+details.e2r summary::before{margin-right:8px;text-indent:0}
+details.e2r .e2a{padding:0 18px 14px 34px;font-size:15px;line-height:1.6}
+details.e2r .e2a ol{padding:0 0 0 22px;margin:0 0 8px}
+details.e2r .e2a li.e2ok{font-weight:600;color:var(--navy)}
+#e2Ch{display:flex;flex-wrap:wrap;justify-content:center;max-width:max-content;margin:0 auto 16px}
+.e2nav{justify-content:space-between;margin-top:8px}
+#e2Start .toolbar,#e2Guide .note-sec .toolbar{margin-top:18px}
+ol.toplist li{margin:0 0 9px;line-height:1.55}
+/* when an option bar wraps on a phone, every row fills the width */
+.seg{justify-content:center}
+.seg button{flex:1 1 auto;border-bottom:1px solid var(--line);margin-bottom:-1px}
+
+/* ============ a hint of red, white and blue — the parchment and gold stay the base ============ */
+:root{--navy:#34507a;--navy-soft:#9fb0c9;--crimson:#a2433f;--crimson-soft:#dcb1ab}
+header .emblem{color:var(--gold-soft)}                 /* gold wreath, navy star, a small red star on top */
+header::after{content:"";display:block;width:138px;height:7px;margin:16px auto 0;border-radius:1px;
+  background:linear-gradient(to bottom,var(--navy) 0 2px,#fffdf7 2px 5px,var(--crimson) 5px 7px);
+  box-shadow:0 0 0 1px rgba(52,80,122,.12);opacity:.9}
+.topic-btn[aria-selected="true"]{color:var(--navy);box-shadow:inset 0 -2px 0 var(--navy)}
+.topic-btn:hover{color:var(--navy)}
+.h2{color:var(--navy)}
+.divider span{color:var(--crimson)}
+.qnum{color:var(--navy)}
+.dots i.on{background:var(--crimson)}
+.progress i{background:var(--navy)}
+.rail .bead{color:var(--crimson);background:var(--crimson);opacity:.55}
+.box h4,.boxrow .box h4{color:var(--navy)}
+.box.next{border-color:var(--navy-soft);border-top:3px solid var(--navy)}
+.seg button[aria-pressed="true"]{color:var(--navy);box-shadow:inset 0 -2px 0 var(--navy)}
+.btn.primary{background:var(--navy);border-color:var(--navy)}
+.btn.primary:hover{background:var(--crimson);border-color:var(--crimson)}
+.tbl th{color:var(--navy)}
+
+/* the Exam 50 button above the practice-exam setup */
+.fifty{text-align:center;margin:18px 0 6px}
+.fifty p{font-size:14px;color:var(--muted);font-style:italic;max-width:520px;margin:10px auto 0;line-height:1.5}
+.orline{text-align:center;font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:22px 0 4px}
+
+.fifty .x50h{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--navy);margin:0 0 6px}
+#x50L{margin:14px auto 0}
+#x50L button{min-width:38px}
+.fifty .x50d{font-style:normal;font-size:14.5px;color:var(--ink-soft);min-height:22px}
+.fifty .x50d b{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+
+/* chapter quiz setup: length and kind */
+.qset{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;margin:0 auto 16px;max-width:760px}
+.qset .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+/* ================= the study-guide app (same look on every page; the theme file sets the accent) ================= */
+section[hidden],.panel[hidden],[hidden]{display:none !important}
+.lead-in{font-style:italic;color:var(--muted);margin:0 0 10px}
+.ga-sec{max-width:760px;margin:0 auto 34px}
+.ga-sec h2{font-family:var(--serif);font-weight:400;font-size:25px;text-align:center;margin:0 0 4px;line-height:1.25}
+.ga-sec h3{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:24px 0 8px}
+.ga-sec p{margin:0 0 8px;font-size:15.5px;line-height:1.6}
+.ga-sec ul,.ga-sec ol{margin:4px 0 10px;padding-left:20px;font-size:15px;line-height:1.55}
+.ga-sec li{margin:4px 0}
+.ga-box{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px 16px;box-shadow:var(--shadow);margin:0 0 12px}
+.ga-box h4{font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 8px;line-height:1.5}
+.ga-box h4 span{letter-spacing:.08em;color:var(--muted)}
+.ga-box p{margin:0 0 6px;font-size:15.5px;line-height:1.55}
+.ga-box p:last-child{margin-bottom:0}
+.ga-box p.ex{color:var(--ink-soft);font-size:14.5px}
+.ga-box.flag{background:var(--surface-2);border-style:dashed}
+.ga-box.flag h4{color:var(--muted)}
+.ga-tbl{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-size:15px;margin:0 0 12px}
+.ga-tbl td,.ga-tbl th{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top;text-align:left;line-height:1.5}
+.ga-tbl tr:last-child td{border-bottom:0}
+.ga-tbl th{font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);background:var(--surface-2)}
+.ga-tbl td.k{font-weight:600;width:34%}
+.ga-tbl td.he,.ga-tbl .he{font-size:22px}
+@media (max-width:560px){ .ga-tbl td.k{width:auto} .ga-tbl td,.ga-tbl th{padding:8px 9px;font-size:14.5px} }
+details.ga-rv{background:var(--surface);border:1px solid var(--line);border-radius:3px;margin:0 0 8px;box-shadow:var(--shadow)}
+details.ga-rv summary{cursor:pointer;list-style:none;padding:12px 16px 12px 34px;text-indent:-18px;font-family:var(--serif);font-size:16px;line-height:1.4}
+details.ga-rv summary::-webkit-details-marker{display:none}
+details.ga-rv summary::before{content:"\25B8";font-size:11px;color:var(--gold);display:inline-block;width:18px;text-indent:0;transition:transform .2s}
+details.ga-rv[open] summary::before{transform:rotate(90deg)}
+details.ga-rv .ga-a{padding:0 18px 14px 34px;font-size:15px;line-height:1.6}
+details.ga-rv .ga-a ol{padding:0 0 0 22px;margin:0 0 8px}
+details.ga-rv .ga-a li.ok{font-weight:600;color:var(--ok)}
+.ga-pick{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:0 auto 18px;max-width:760px}
+.ga-pick select{font-family:var(--serif);font-size:16px;padding:9px 12px;min-height:42px;border:1px solid var(--line-strong);border-radius:2px;background:var(--surface);color:var(--ink);max-width:100%}
+.ga-nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;max-width:760px;margin:6px auto 0}
+.ga-count{text-align:center;font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.qset{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;align-items:center;margin:0 auto 16px;max-width:820px}
+.qset .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.qset .label,.label{font-family:var(--sans);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.qset select{font-family:var(--serif);font-size:15px;padding:8px 10px;min-height:40px;border:1px solid var(--line-strong);border-radius:2px;background:var(--surface);color:var(--ink);max-width:280px}
+.seg{justify-content:center}
+.seg button{flex:1 1 auto;border-bottom:1px solid var(--line);margin-bottom:-1px}
+.ga-go{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 6px}
+.ga-cover .cv{filter:blur(6px);cursor:pointer;transition:filter .2s}
+.ga-cover .cv.show{filter:none}
+.he{font-family:"SBL Hebrew","Ezra SIL","Times New Roman","Arial Hebrew","David",serif;direction:rtl;unicode-bidi:isolate;font-size:1.25em;line-height:1.3}
+.big.he{font-size:clamp(48px,12vw,84px)}
+.mid.he{font-size:clamp(34px,8vw,52px)}
+.qtext .he{font-size:1.5em}
+.opt .he{font-size:1.35em}
+mark{background:linear-gradient(transparent 58%, rgba(198,164,105,.42) 58%, rgba(198,164,105,.42) 92%, transparent 92%);color:inherit;padding:0 .08em}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="lf" d="M0 0 C4 -2.7 9.5 -2.7 14 0 C9.5 2.7 4 2.7 0 0 Z"/>
+    <path id="st" d="M0 -10 L2.245 -3.09 L9.51 -3.09 L3.633 1.18 L5.88 8.09 L0 3.82 L-5.88 8.09 L-3.633 1.18 L-9.51 -3.09 L-2.245 -3.09 Z"/>
+  </defs>
+  <!-- laurel spray with a star at each tip and one in the middle -->
+  <symbol id="flourish" viewBox="0 0 320 44">
+    <g id="flh">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round">
+        <path d="M158 23 C120 23 92 10 42 15 C34 15.8 28 19 24 24"/>
+        <path d="M156 30 C126 33 104 26 70 27 C58 27.4 50 30 44 33" stroke-width=".8" opacity=".7"/>
+        <path d="M44 33 c-5 -1 -9 3 -7 7 c2 3 6 2 6 -1" stroke-width=".8" opacity=".7"/>
+      </g>
+      <g fill="currentColor">
+        <use href="#lf" transform="translate(140 22.5) rotate(205) scale(.9)"/>
+        <use href="#lf" transform="translate(126 21) rotate(150) scale(.9)"/>
+        <use href="#lf" transform="translate(112 18.5) rotate(207) scale(.9)"/>
+        <use href="#lf" transform="translate(98 15.8) rotate(152) scale(.9)"/>
+        <use href="#lf" transform="translate(84 14.3) rotate(209) scale(.9)"/>
+        <use href="#lf" transform="translate(70 14) rotate(154) scale(.9)"/>
+        <use href="#lf" transform="translate(56 14.5) rotate(210) scale(.9)"/>
+        <use href="#lf" transform="translate(42 15.5) rotate(156) scale(.85)"/>
+        <use href="#st" transform="translate(24 24) scale(.36)"/>
+      </g>
+    </g>
+    <use href="#flh" transform="matrix(-1 0 0 1 320 0)"/>
+    <use href="#st" transform="translate(160 22) scale(.72)" fill="currentColor"/>
+  </symbol>
+  <!-- card corner: the ruled L, a star in the pocket, two leaves along the inner line -->
+  <symbol id="corner" viewBox="0 0 60 60">
+    <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+      <path d="M4 58 V26 C4 12 12 4 26 4 H58"/>
+      <path d="M12 52 V30 C12 20 20 12 30 12 H52" stroke-width=".7" opacity=".7"/>
+    </g>
+    <g fill="currentColor">
+      <use href="#st" transform="translate(7.2 7.2) scale(.42)"/>
+      <use href="#lf" transform="translate(30 12) rotate(-10) scale(.9)" opacity=".8"/>
+      <use href="#lf" transform="translate(12 30) rotate(80) scale(.9)" opacity=".8"/>
+    </g>
+  </symbol>
+  <!-- masthead emblem: a laurel wreath around a star, ringed like a seal -->
+  <symbol id="emblem" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="56.5" fill="none" stroke="currentColor" stroke-width=".9" opacity=".55"/>
+    <circle cx="60" cy="60" r="59" fill="none" stroke="currentColor" stroke-width=".5" opacity=".35"/>
+    <g id="wreath">
+      <path d="M56.5 99.8 A40 40 0 0 0 46.3 22.4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+      <g fill="currentColor" opacity=".9">
+        <use href="#lf" transform="translate(53.1 99.4) rotate(155)"/>
+        <use href="#lf" transform="translate(41.2 95.3) rotate(243)"/>
+        <use href="#lf" transform="translate(31.2 87.8) rotate(191)"/>
+        <use href="#lf" transform="translate(24 77.5) rotate(279)"/>
+        <use href="#lf" transform="translate(20.4 65.6) rotate(227)"/>
+        <use href="#lf" transform="translate(20.6 53.1) rotate(315)"/>
+        <use href="#lf" transform="translate(24.7 41.2) rotate(263)"/>
+        <use href="#lf" transform="translate(32.2 31.2) rotate(351)"/>
+        <use href="#lf" transform="translate(42.5 24) rotate(299)"/>
+      </g>
+    </g>
+    <use href="#wreath" transform="matrix(-1 0 0 1 120 0)"/>
+    <use href="#st" transform="translate(60 60) scale(2.2)" fill="#34507a"/>
+    <use href="#st" transform="translate(60 17) scale(.42)" fill="#a2433f"/>
+  </symbol>
+</svg>
+
+<div class="rail left" aria-hidden="true">
+  <span class="stem"></span>
+  <span class="bead top"></span>
+  <svg class="vine" viewBox="0 0 44 320" aria-hidden="true"><g transform="translate(44,0) rotate(90)"><use href="#flourish" width="320" height="44"/></g></svg>
+  <span class="bead bot"></span>
+  <span class="stem"></span>
+</div>
+<div class="rail right" aria-hidden="true">
+  <span class="stem"></span>
+  <span class="bead top"></span>
+  <svg class="vine" viewBox="0 0 44 320" aria-hidden="true"><g transform="translate(44,0) rotate(90)"><use href="#flourish" width="320" height="44"/></g></svg>
+  <span class="bead bot"></span>
+  <span class="stem"></span>
+</div>
+
+<div class="wrap">
+  <header>
+    <svg class="emblem" viewBox="0 0 120 120" aria-hidden="true"><use href="#emblem"/></svg>
+    <p class="eyebrow">Study Guide &middot; Exam 3</p>
+    <h1>Politics &amp; American Culture</h1>
+    <p class="sub">Wilson, chapters 14 and 16&ndash;20 &middot; the presidency, the judiciary, social welfare, economic policy, foreign policy, American democracy</p>
+    <svg class="orn" viewBox="0 0 320 44" aria-hidden="true"><use href="#flourish"/></svg>
+  </header>
+  <nav class="topics" role="tablist" aria-label="Sections"></nav>
+  <main></main>
+  <footer>
+    <p>Built from the professor&rsquo;s Exam 3 study guide (chapters 14, 16, 17, 18, 19 and 20). Wilson, <i>American Government: Institutions and Policies</i>. Where the guide says its highlights are incomplete, the page says &ldquo;check the reading.&rdquo;</p>
+    <span class="keys">Quizzes <kbd>1</kbd>&ndash;<kbd>4</kbd> <kbd>Enter</kbd></span>
+  </footer>
+</div>
+<script>
+(function(){
+"use strict";
+/* ================================================================ Politics and American Culture · Exam 3
+   Source: the professor's "Politics and American Culture: Study Guide" for chapters 14, 16, 17, 18,
+   19 and 20 (sent 2-dec). The app IS that guide: each chapter's key terms, core concepts (a short
+   answer and one example), the review questions answered, his practice check with his key, and the
+   cross-chapter review. Where the guide says its highlights are incomplete (reading checkpoints),
+   the page says "check the reading" and only adds standard facts, marked as such.                   */
+var APP = {id:"pac3"};
+APP.intros = {
+  start:"Exam 3 covers Wilson chapters 14 and 16&ndash;20: the presidency, the judiciary, social welfare, economic policy, foreign policy and American democracy. Start with the short version below.",
+  guide:"His study guide, one chapter at a time, in his order. Each core concept has a short answer and one example. Review questions open when you tap them.",
+  practice:"Questions written from his study guide. Pick a chapter, a length and a kind. &ldquo;His practice check&rdquo; is his own 18 questions with his key."
+};
+APP.pcTitle = "His practice check";
+
+APP.start = {
+  intro:"Two short tables first: the pairs that are easy to mix up, and the numbers worth knowing. Then a quick set across all six chapters.",
+  tables:[
+    {h:"The pairs to keep apart", rows:[
+      ["Presidential vs. parliamentary", "A <b>prime minister</b> is chosen by the legislature and picks ministers from parliament, so the party always has a majority. A <b>president</b> is elected on his own and may face a Congress run by the other party."],
+      ["Divided government vs. gridlock", "<b>Divided</b> = one party has the White House, the other has one or both houses of Congress. <b>Gridlock</b> = the government cannot act. Divided does not automatically mean more gridlock."],
+      ["Veto message vs. pocket veto vs. line-item veto", "<b>Veto message</b>: sent back within 10 days. <b>Pocket veto</b>: not signed within 10 days and Congress adjourns. <b>Line-item veto</b>: approving only parts of a bill &mdash; presidents do <b>not</b> have it."],
+      ["Executive order vs. signing statement vs. executive privilege", "<b>Order</b> = a directive for action inside the executive branch. <b>Signing statement</b> = what the president thinks a new law means and how to enforce it. <b>Privilege</b> = withholding information from Congress."],
+      ["White House Office vs. EOP vs. cabinet", "<b>White House Office</b> = the president&rsquo;s personal staff (about 400&ndash;500). <b>EOP</b> = agencies that report to him but are outside the White House (OMB, NSC). <b>Cabinet</b> = heads of the 15 departments; not in the Constitution."],
+      ["Bully pulpit vs. going public", "Both use speeches. <b>Bully pulpit</b> = using the office&rsquo;s prestige to guide or mobilize the public. <b>Going public</b> = appealing straight to the people to build support for policies."],
+      ["Judicial restraint vs. activism", "<b>Restraint</b>: apply only rules stated in or clearly implied by the Constitution&rsquo;s words. <b>Activism</b>: find the general principles underneath and apply them, amplified by a moral or economic philosophy."],
+      ["Federal-question vs. diversity cases", "<b>Federal-question</b>: arise under the Constitution, U.S. laws or treaties. <b>Diversity</b>: citizens of different states."],
+      ["Fiscal vs. monetary policy", "<b>Fiscal</b> = tax and spending laws (Congress). <b>Monetary</b> = money, bank deposits and interest rates (the Fed)."],
+      ["Entitlements vs. discretionary spending", "<b>Entitlements</b> are mandated by law (Social Security, Medicare, veterans&rsquo; benefits, food stamps, interest on the debt). <b>Discretionary</b> is set each year through appropriations."],
+      ["New Deal vs. Great Society", "<b>New Deal</b> = Roosevelt, 1930s; cornerstone: the Social Security Act of 1935. <b>Great Society</b> = Johnson; cornerstone: Medicare, plus the war on poverty."],
+      ["Isolationism vs. containment", "<b>Isolationism</b> = withdraw from world affairs. <b>Containment</b> = a worldview of active engagement (the chapter gives the full definition)."],
+      ["Divided government vs. polarization", "<b>Divided government</b> is about which party holds which branch. <b>Polarization</b> is a deep and wide conflict over a policy."],
+      ["Old vs. new party system", "<b>Old</b>: state and local party leaders at national conventions. <b>New</b>: activists in primaries and caucuses."]
+    ]},
+    {h:"Numbers worth knowing", rows:[
+      ["10 days", "The veto message must come within 10 days of passage. Not signing within 10 days before Congress adjourns = pocket veto."],
+      ["3", "Minimum electoral votes for a state; the District of Columbia has 3."],
+      ["Senators + representatives", "A state&rsquo;s electoral votes. No majority &rarr; the House chooses, one vote per state."],
+      ["15", "Executive departments; their heads form the cabinet."],
+      ["400&ndash;500", "People in the White House Office, typically."],
+      ["Majority / two-thirds", "House impeaches by a majority; the Senate convicts by two-thirds."],
+      ["1857 &middot; 1954", "Dred Scott &middot; the school segregation ruling."],
+      ["1935", "Social Security Act."],
+      ["27", "Amendments in more than 225 years."]
+    ]}
+  ],
+  go:[["Quick 15 &middot; all chapters","all/15/all"],["His 18 practice-check questions","all/0/pc"],["Open the study guide","open:c14"]]
+};
+
+APP.sections = [
+/* ------------------------------------------------------------------------------------------ 14 */
+{id:"c14", nav:"Ch. 14 · The Presidency", title:"Chapter 14 &middot; The Presidency",
+ head:{pages:"Assigned highlights: pp. 336&ndash;369", question:"What powers and resources does the president have, and how do institutions, popularity, and persuasion limit them?",
+   goals:"Compare presidential and parliamentary systems; explain divided government and gridlock; trace the evolution of the office; identify tools of presidential influence; describe the organization of the executive branch."},
+ terms:[
+  ["Parliamentary system","The prime minister is the chief executive, chosen by the legislature rather than by voters."],
+  ["Divided government","One party controls the White House and a different party controls one or both houses of Congress."],
+  ["Gridlock","The government cannot act because rival parties control different parts of it."],
+  ["Electoral College","The people chosen to cast each state&rsquo;s votes for president; one electoral vote per senator and representative; D.C. has three."],
+  ["Bully pulpit","Using public speeches and the office&rsquo;s prestige and visibility to guide or mobilize the public."],
+  ["Going public","A modern president appealing directly to the public to build support for policies."],
+  ["Veto message","A message to Congress that a bill passed by both chambers will not be signed; due within 10 days of passage."],
+  ["Pocket veto","A bill fails because the president did not sign it within 10 days before Congress adjourns."],
+  ["Line-item veto","Approving some provisions of a bill and disapproving others; presidents do not have it."],
+  ["Executive privilege","The asserted right to withhold information Congress may want from the president or subordinates."],
+  ["Executive order","A presidential directive that calls for action within the executive branch."],
+  ["Signing statement","A document showing what the president thinks of a new law and how it ought to be enforced."],
+  ["Ad hoc structure","Several subordinates, cabinet officers and committees report directly to the president on different matters."],
+  ["Executive Office of the President (EOP)","Agencies that report directly to the president and perform staff services but are not in the White House itself."],
+  ["Cabinet","The heads of the 15 executive departments."],
+  ["Impeachment","Charges against a president approved by a majority of the House."]
+ ],
+ concepts:[
+  {h:"Presidential and parliamentary systems differ in structure", p:"pp. 336&ndash;337", a:"A prime minister is chosen by the legislature and picks ministers from parliament. In the U.S., no sitting member of Congress may hold an executive office, and presidents are often outsiders to national office.", ex:"A British prime minister&rsquo;s ministers are members of Parliament; a U.S. senator named to the cabinet must give up the Senate seat."},
+  {h:"A president has no guaranteed legislative majority", p:"pp. 337&ndash;338", a:"A prime minister&rsquo;s party or coalition holds a majority by definition. A president&rsquo;s party may not control Congress. Divided government has been common, even though Americans say they dislike it.", ex:"A Republican president with a Democratic House must bargain for every bill."},
+  {h:"Gridlock is not simply a flaw", p:"pp. 338&ndash;339", a:"Unified government is &ldquo;something of a myth&rdquo;: parties are split by ideology, and the president and Congress are institutional rivals. Some gridlock is a consequence of representative democracy, which differs from direct democracy.", ex:"Even with one party in charge of both branches, members from different regions can block their own president&rsquo;s bill."},
+  {h:"Article II provides powers of different kinds", p:"pp. 339&ndash;340", a:"Some powers he uses alone; some are shared with the Senate (treaties, appointments); some with all of Congress (legislation). The greatest source of power is politics and public opinion, not the Constitution.", ex:"Commander in chief and pardons = alone. A treaty = needs the Senate. A new law = needs both houses."},
+  {h:"The presidency evolved over time", p:"pp. 340&ndash;348", a:"Founding-era state constitutions gave power mainly to legislatures, yet the Framers created a single executive. The office grew through the first presidents, Jackson&rsquo;s vetoes and popular leadership, Lincoln&rsquo;s wartime actions, a reassertion of congressional power after Lincoln, and the modern presidency since the 1930s.", ex:"Jackson used the veto on policy grounds and claimed to speak for the people; after Lincoln, Congress took the lead again until the 1930s."},
+  {h:"The Electoral College rules shape elections", p:"pp. 342, 346&ndash;347", a:"Each state gets electoral votes equal to its senators plus representatives (minimum three). No majority &rarr; the House picks among the leaders, one vote per state. The 2000 and 2016 elections brought pressure to change or abolish it.", ex:"Because big states carry many votes, candidates spend most of their time in large and close states."},
+  {h:"Persuasion is central to modern presidential influence", p:"pp. 348&ndash;349", a:"Presidents address three audiences: Washington leaders, party activists and officeholders, and the many publics. George C. Edwards III argues speeches mostly reinforce existing views rather than change them.", ex:"A prime-time address cheers the president&rsquo;s supporters but rarely moves the other side."},
+  {h:"Popularity helps but declines", p:"pp. 349&ndash;352", a:"Other things equal, a more popular president gets a higher share of bills passed. Popularity is hard to predict, is moved by events he does not control, and tends to fall over time.", ex:"A new president&rsquo;s first-year approval usually ends higher than his last-year approval."},
+  {h:"Vetoes, executive orders and signing statements are policy tools", p:"pp. 353&ndash;356", a:"The president must accept or reject a whole bill. Executive orders have the force of law but last only as long as the president allows or the courts permit. Signing statements may declare part of a law unconstitutional.", ex:"A new president can cancel his predecessor&rsquo;s executive orders on his first day."},
+  {h:"Personality, staff and organization affect leadership", p:"pp. 356&ndash;362", a:"Leadership styles differ. The White House Office has about 400&ndash;500 people; the EOP includes OMB and the National Security Council; the cabinet is not mentioned in the Constitution.", ex:"One president runs a tight chain of command; another uses an ad hoc structure where many aides report to him directly."},
+  {h:"Programs, succession and removal", p:"pp. 364&ndash;369", a:"A president may push a program on nearly every issue or focus on a few, and crises constrain either way. The Twenty-fifth Amendment covers disability and succession. Removal = House impeachment (majority) and Senate conviction (two-thirds).", ex:"The House can impeach with a bare majority, but without 67 senators the president stays."}
+ ],
+ review:[
+  ["Compare how a prime minister and a president are chosen and how each relates to the legislature.", "The prime minister is chosen by the legislature and his ministers come from parliament, so his party or coalition has a majority by definition. The president is elected separately (through the Electoral College), no member of Congress can serve in his cabinet, and his party may not control Congress."],
+  ["Why does divided government not necessarily produce more gridlock than unified government?", "Unified government is &ldquo;something of a myth&rdquo;: parties are divided by ideology, and the president and Congress are rivals as institutions whatever party they belong to. So bills can stall under one party too. Some gridlock is simply what representative democracy produces."],
+  ["Distinguish powers the president exercises alone from powers shared with the Senate or Congress.", "Alone: commander in chief, pardons, receiving ambassadors, executive orders. With the Senate: treaties and appointments (ambassadors, judges, cabinet). With all of Congress: legislation (he signs or vetoes)."],
+  ["How did Jackson and Lincoln each expand presidential power, and what changed after Lincoln?", "Jackson used the veto more than earlier presidents and on policy grounds, and presented himself as the people&rsquo;s direct representative. Lincoln took broad wartime actions (raising forces and spending money before Congress approved, suspending habeas corpus, the Emancipation Proclamation). After Lincoln, Congress reasserted its power and led until the modern presidency of the 1930s."],
+  ["Identify the four features that distinguish the modern presidency from earlier chief executives.", "His guide does not list the four. Commonly named: a large staff and executive branch, an expected legislative program, constant public leadership through mass media (going public), and a leading role in foreign affairs. <b>Check the four the book gives</b> (around pp. 347&ndash;348)."],
+  ["Explain the Electoral College&rsquo;s allocation of votes and why candidates focus on large states.", "Each state has as many electors as senators plus representatives (minimum three; D.C. has three). Nearly all states give all their electors to the statewide winner, so carrying a few large states delivers a big block of the 270 needed."],
+  ["Why does the highlights&rsquo; discussion suggest that presidential speeches may not change public opinion much?", "George C. Edwards III found that speeches mostly reinforce what people already think. Supporters cheer, opponents tune out."],
+  ["Compare a veto message, a pocket veto, and a line-item veto.", "A veto message returns the bill within 10 days with his objections (Congress can try to override). A pocket veto happens when he does not sign within 10 days before Congress adjourns. A line-item veto would reject only parts of a bill; presidents do not have it."],
+  ["Distinguish the White House Office, the Executive Office of the President, and the cabinet.", "White House Office = his closest personal staff (about 400&ndash;500). EOP = agencies reporting to him but outside the White House (OMB, National Security Council). Cabinet = the heads of the 15 departments; it is not in the Constitution."],
+  ["Reading checkpoint: the Twenty-fifth Amendment, the cabinet table, and the 10 largest states.", "Standard facts to check against the book: the Twenty-fifth Amendment lets the vice president become president if the president dies or resigns, lets the president fill a vice-presidential vacancy with approval of both houses, and lets the vice president and a majority of the cabinet declare the president unable to serve (Congress decides a dispute by two-thirds). The 15 departments: State, Treasury, Defense, Justice, Interior, Agriculture, Commerce, Labor, Health and Human Services, Housing and Urban Development, Transportation, Energy, Education, Veterans Affairs, Homeland Security. Use the book&rsquo;s figure for the 10 largest states; the guide says the highlights garbled it."],
+  ["Essay: the president&rsquo;s greatest power comes from politics and public opinion, not the Constitution.", "Build it in three steps. <b>Persuasion</b>: he must win three audiences (Washington, party activists, the publics), yet Edwards shows speeches mostly reinforce views. <b>Popularity</b>: popular presidents pass more bills, but popularity falls and depends on events. <b>Institutional limits</b>: no guaranteed majority, divided government, shared powers, the Senate, courts limiting executive orders. Conclude: the Constitution gives a few tools; politics decides how far they reach."]
+ ],
+ checks:[
+  {n:"14.1", q:"In a parliamentary system, the prime minister is chosen by:", o:["The voters directly","The legislature","The Supreme Court","The cabinet"], a:1, e:"A prime minister is chosen by the legislature."},
+  {n:"14.2", q:"A bill fails to become law because the president did not sign it within 10 days before Congress adjourns. This is a:", o:["Veto message","Signing statement","Pocket veto","Line-item veto"], a:2, e:"A pocket veto occurs when the president does not sign within 10 days before adjournment."},
+  {n:"14.3", q:"Which body consists of agencies that report directly to the president but are not located in the White House itself?", o:["The cabinet","The Executive Office of the President","The Electoral College","The Senate"], a:1, e:"EOP agencies report directly to the president but are outside the White House itself."}
+ ]},
+/* ------------------------------------------------------------------------------------------ 16 */
+{id:"c16", nav:"Ch. 16 · The Judiciary", title:"Chapter 16 &middot; The Judiciary",
+ head:{pages:"Assigned highlights: pp. 404&ndash;427", question:"How do federal courts use judicial review, how are judges selected, and how do courts make policy?",
+   goals:"Explain judicial review; compare judicial restraint and activism; trace the Court&rsquo;s historical development; describe jurisdiction; evaluate the courts&rsquo; policymaking role."},
+ terms:[
+  ["Judicial review","The right of federal courts to declare laws of Congress and acts of the executive void and unenforceable if they conflict with the Constitution."],
+  ["Judicial restraint","Judges should confine themselves to rules stated in or clearly implied by the Constitution&rsquo;s language."],
+  ["Judicial activism","Judges should discover the general principles under the Constitution and apply them, amplifying them by a moral or economic philosophy."],
+  ["Constitutional court","A court exercising the judicial powers of Article III; its judges have constitutional protection and may not be fired."],
+  ["Litmus test","A test of ideological purity used in selecting judges."],
+  ["Dual court system","Separate state and federal court systems, which complicates which cases federal courts may hear."],
+  ["Federal-question cases","Cases arising under the Constitution, the laws of the United States, and treaties."],
+  ["Diversity cases","Cases involving citizens of different states."],
+  ["Precedent","Earlier judicial decisions that give law stability and predictability."],
+  ["Dred Scott case (1857)","Chief Justice Taney held that African Americans were not citizens and that the Missouri Compromise was unconstitutional."]
+ ],
+ concepts:[
+  {h:"The judiciary was designed as a limited branch", p:"p. 404", a:"In Federalist No. 78, Hamilton called the federal courts &ldquo;the least dangerous&rdquo; branch: they command neither the sword nor the purse.", ex:"A court cannot send troops or spend money to carry out its own ruling; it depends on the other branches."},
+  {h:"Judicial review is the courts&rsquo; chief check", p:"p. 406", a:"It lets federal courts void laws and executive acts that conflict with the Constitution. How judges should use it: restraint or activism.", ex:"Striking down an act of Congress as unconstitutional is judicial review."},
+  {h:"Early Court history centered on national supremacy", p:"p. 407", a:"From 1789 to the Civil War the Court focused on the nation&ndash;state relationship. Under John Marshall it held that national law is dominant and that the Court decides what the Constitution means. Taney&rsquo;s Dred Scott opinion is called perhaps the most disastrous ever issued.", ex:"When a state law clashed with a federal law, the Marshall Court sided with the national law."},
+  {h:"The Court&rsquo;s economic role changed constitutional meaning", p:"p. 408", a:"The Court showed strong attachment to private property and read the Fourteenth Amendment as also protecting corporations from unreasonable regulation, so businesses challenged regulations in court.", ex:"A company sues to overturn a state law on working hours, claiming it takes property without due process."},
+  {h:"Article III creates only the Supreme Court", p:"p. 412", a:"Constitutional court judges have constitutional protection. Congress shapes the rest of the federal court system.", ex:"The district courts and courts of appeals exist because Congress created them."},
+  {h:"Judicial selection is political", p:"pp. 413&ndash;416", a:"Democratic judges are more likely to reach liberal decisions, Republican judges conservative ones. The litmus test matters most for Supreme Court nominees, and senators may reject nominees for many reasons.", ex:"Senators question a nominee closely about past rulings to guess how the nominee will vote."},
+  {h:"Jurisdiction is defined by the Constitution and by implication", p:"p. 416", a:"Federal courts hear federal-question and diversity cases; other matters are left to state courts.", ex:"A contract dispute between a Texan and an Ohioan can go to federal court as a diversity case."},
+  {h:"Courts make policy", p:"pp. 423&ndash;425", a:"They reinterpret law, extend existing laws and design remedies. Precedent gives practical predictability. Supporters point to the 1954 segregation ruling; critics say judges lack expertise in administration, prisons and the environment.", ex:"A judge who orders how a state must run its prisons is designing a remedy."},
+  {h:"Congress and the states can respond to the Court", p:"p. 427", a:"A constitutional amendment can undo a Supreme Court interpretation, though rarely; the Eleventh Amendment is an example.", ex:"After the Court let a citizen of one state sue another state, the Eleventh Amendment reversed it."}
+ ],
+ review:[
+  ["Why did Hamilton describe the judiciary as &ldquo;the least dangerous&rdquo; branch?", "Because it controls neither the sword (the executive) nor the purse (Congress). It has only judgment and must rely on the other branches to enforce its decisions (Federalist No. 78)."],
+  ["Define judicial review and explain why it is central to checks and balances.", "The right of federal courts to declare laws of Congress and executive acts void if they conflict with the Constitution. It is the courts&rsquo; main check on the other two branches."],
+  ["Compare judicial restraint and judicial activism.", "Restraint: apply only what the Constitution&rsquo;s words state or clearly imply. Activism: find the general principles behind the Constitution and apply them, amplified by a moral or economic philosophy."],
+  ["How did John Marshall&rsquo;s Court strengthen national law?", "It held that national law is dominant over state law and that the Supreme Court decides what the Constitution means (judicial review)."],
+  ["Why is the Dred Scott decision regarded as a major failure of judicial reasoning?", "Taney held that African Americans were not citizens and that Congress could not ban slavery in the territories (the Missouri Compromise was unconstitutional). It denied basic rights, inflamed the nation before the Civil War, and is called perhaps the most disastrous opinion ever."],
+  ["Explain how the Fourteenth Amendment was interpreted in relation to private property and corporations.", "The Court read it as protecting corporations, not only individuals, from unreasonable regulation of their property. Businesses then used it to challenge government regulations."],
+  ["Distinguish federal-question cases from diversity cases.", "Federal-question cases arise under the Constitution, federal laws or treaties. Diversity cases involve citizens of different states."],
+  ["What is a litmus test in judicial selection, and why is it controversial?", "A test of ideological purity (for example, a nominee&rsquo;s view on a hot issue). Critics say it makes judges look like politicians and pressures them to decide cases before hearing them."],
+  ["Why is precedent important both practically and for the stability of law?", "Practically, it lets people predict how courts will rule and plan around it. For the law, it keeps decisions consistent over time."],
+  ["Reading checkpoint: political liberty (p. 409), Figure 16.5 on court structure, congressional responses.", "Not in the highlights. Standard facts to check: the federal courts run in three levels (district courts, courts of appeals, Supreme Court); Congress can respond by changing the Court&rsquo;s jurisdiction, the number of judges, or passing new laws and amendments."],
+  ["Essay: is judicial activism a necessary part of constitutional government?", "For: the 1954 segregation ruling ended legal school segregation when the elected branches would not act. Against: judges lack expertise in running prisons, schools and environmental programs, and are not elected. Balance: Congress and the states keep checks (amendments such as the Eleventh, laws, appointments), so activism is limited."]
+ ],
+ checks:[
+  {n:"16.1", q:"The power of federal courts to declare laws void for conflicting with the Constitution is:", o:["Judicial review","Executive privilege","A pocket veto","Diversity jurisdiction"], a:0, e:"That is judicial review."},
+  {n:"16.2", q:"Cases between citizens of different states are called:", o:["Federal-question cases","Diversity cases","Impeachment cases","Precedent cases"], a:1, e:"Diversity cases involve citizens of different states."},
+  {n:"16.3", q:"The approach that judges should confine themselves to rules stated in or clearly implied by the Constitution is called:", o:["Judicial activism","Judicial restraint","A litmus test","Supply-side theory"], a:1, e:"That is judicial restraint."}
+ ]},
+/* ------------------------------------------------------------------------------------------ 17 */
+{id:"c17", nav:"Ch. 17 · Social Welfare", title:"Chapter 17 &middot; Social Welfare Policy",
+ head:{pages:"Assigned highlights: pp. 437&ndash;445 (limited excerpts)", question:"What is the constitutional basis for social welfare policy, how did it develop, and what makes the American welfare state distinctive?",
+   goals:"Explain the general welfare clause and its competing interpretations; trace social welfare policy from the New Deal to the Great Society; distinguish kinds of social welfare programs; identify distinctive features of the American welfare state."},
+ terms:[
+  ["General welfare clause","Article I, section 8: Congress may &ldquo;provide for the &hellip; general Welfare.&rdquo; Defenders of the Constitution disagreed from the start about its meaning."],
+  ["Social Security Act of 1935","The largest early social welfare law and a cornerstone of Roosevelt&rsquo;s New Deal."],
+  ["New Deal","Franklin Roosevelt&rsquo;s program of the 1930s; the Social Security Act was its cornerstone."],
+  ["Great Society","Johnson&rsquo;s programs, including Medicare and the &ldquo;war on poverty,&rdquo; going far beyond the New Deal."],
+  ["Medicare","A cornerstone of the Great Society; with Social Security, one of the two largest federal social welfare programs."],
+  ["Means test","Introduced when the book sorts programs into two kinds; the full definition is in the reading. (Standard meaning: benefits only for people whose income is low enough.)"],
+  ["Welfare state","The programs that give benefits such as retirement support and medical help; the American version has four distinctive features."]
+ ],
+ concepts:[
+  {h:"The Constitution&rsquo;s welfare language is contested", p:"p. 437", a:"Article I, section 8 gives Congress power to provide for the general welfare, but the Constitution&rsquo;s own defenders disagreed from the first about what that allows.", ex:"One side reads it as a broad power to spend for any national good; the other as limited to the powers listed after it."},
+  {h:"The Social Security Act was the biggest early program", p:"pp. 437, 439", a:"The Social Security Act of 1935 became a cornerstone of Roosevelt&rsquo;s New Deal.", ex:"Retirement checks for older Americans began with this law."},
+  {h:"The Great Society extended federal programs", p:"pp. 439&ndash;440", a:"Medicare became a cornerstone of Johnson&rsquo;s Great Society, and the war on poverty went far beyond the New Deal. Social Security and Medicare are the two largest federal social welfare programs.", ex:"Medical coverage for people over a certain age came with the Great Society, thirty years after Social Security."},
+  {h:"There are two kinds of social welfare programs", p:"pp. 441&ndash;442", a:"Social Security and Medicare give retirement or medical benefits to almost every citizen who reaches a certain age. The means test points to the other kind of program; the reading gives the full classification.", ex:"A retired doctor and a retired janitor both get Social Security; a means-tested program would only help the one with low income."},
+  {h:"Who benefits is a question of who deserves to benefit", p:"p. 444", a:"The first distinctive feature of the American welfare state: most Americans have seen eligibility as a matter of desert.", ex:"People who paid in while working are seen as having earned their benefits."},
+  {h:"Federalism shapes national social welfare policy", p:"p. 445", a:"Another distinctive factor: federalism affects how national welfare policy is designed and carried out.", ex:"A national program is often run through the states, so benefits can differ from state to state."}
+ ],
+ review:[
+  ["What does Article I, section 8 say about the general welfare, and why was its meaning disputed?", "It gives Congress power to &ldquo;provide for the &hellip; general Welfare.&rdquo; Even the Constitution&rsquo;s defenders disagreed over whether that is a broad power to spend for the nation&rsquo;s good or a narrow one tied to the listed powers."],
+  ["Why is the Social Security Act of 1935 considered a cornerstone of the New Deal?", "It was the largest early social welfare law, the center of Roosevelt&rsquo;s program, and it still pays benefits to almost every older American."],
+  ["Compare the New Deal and the Great Society in the scope of their social welfare programs.", "The New Deal (Roosevelt, 1930s) built the base with Social Security. The Great Society (Johnson) added Medicare and the war on poverty and went far beyond the New Deal."],
+  ["Which two programs are the largest federal social welfare programs, and who receives their benefits?", "Social Security and Medicare; almost every citizen who has reached a certain age."],
+  ["Explain the idea that who benefits depends on who deserves to benefit.", "Most Americans judge eligibility by desert: benefits seem fair for people who earned them or cannot help their situation, less so for others. That shapes which programs are popular."],
+  ["How does federalism affect national social welfare policy?", "Programs are designed and carried out with the states, so how a national policy works depends partly on state choices."],
+  ["Reading checkpoint: means test, the two kinds of programs, the four features, the Affordable Care Act.", "Not in the highlights. Standard meaning to check: a means test limits benefits to people below an income level (Medicaid, food stamps), unlike programs for nearly everyone of a certain age (Social Security, Medicare). The guide gives only the first feature (desert) and federalism of the four. Read the ACA section in the book."],
+  ["Essay: how did the New Deal and Great Society shape the American welfare state?", "Start with the general welfare clause and the dispute over its reach. The New Deal&rsquo;s Social Security Act and the Great Society&rsquo;s Medicare became the two largest programs, both for nearly everyone of a certain age. Add the idea of desert (who deserves to benefit) and federalism (programs run with the states). Conclude: a welfare state built in two big steps, shaped by American ideas about earning benefits and by divided government."]
+ ],
+ checks:[
+  {n:"17.1", q:"The Social Security Act of 1935 became a cornerstone of which president&rsquo;s program?", o:["Roosevelt&rsquo;s New Deal","Johnson&rsquo;s Great Society","Reagan&rsquo;s supply-side program","Clinton&rsquo;s reforms"], a:0, e:"The Social Security Act was a New Deal cornerstone."},
+  {n:"17.2", q:"Which program became a cornerstone of Johnson&rsquo;s Great Society?", o:["Social Security","Medicare","The Federal Reserve","The Electoral College"], a:1, e:"Medicare was a Great Society cornerstone."},
+  {n:"17.3", q:"Social Security and Medicare provide benefits to:", o:["Only the poor","Almost every citizen who has reached a certain age","Only federal employees","Only state residents"], a:1, e:"They cover almost every citizen who has reached a certain age."}
+ ]},
+/* ------------------------------------------------------------------------------------------ 18 */
+{id:"c18", nav:"Ch. 18 · Economic Policy", title:"Chapter 18 &middot; Economic Policy",
+ head:{pages:"Assigned highlights: pp. 473&ndash;477 (limited excerpts)", question:"What tools do government institutions use to shape the economy, and how is federal money raised and spent?",
+   goals:"Distinguish fiscal and monetary policy; explain supply-side theory; identify the roles of the Federal Reserve and Congress; distinguish entitlements from discretionary spending."},
+ terms:[
+  ["Supply-side theory","The belief that lower taxes and fewer regulations will stimulate the economy."],
+  ["Federal Reserve System (the Fed)","The institution that sets monetary policy."],
+  ["Monetary policy","Shaping the economy by controlling the amount of money and bank deposits and the interest rates charged for money."],
+  ["Fiscal policy","Managing the economy through tax and spending laws."],
+  ["Entitlements","Spending commitments such as Social Security and Medicare payments, veterans&rsquo; benefits, food stamps, and interest owed to holders of Treasury bonds."],
+  ["Discretionary spending","Spending not mandated by law but set by Congress through the appropriations process."]
+ ],
+ concepts:[
+  {h:"Supply-side economics emphasizes taxes and regulation", p:"p. 473", a:"Its central claim: lower taxes and fewer regulations stimulate the economy.", ex:"A plan to cut business taxes and remove rules so firms invest more is supply-side."},
+  {h:"The Federal Reserve controls monetary policy", p:"p. 474", a:"The Fed works through the amount of money and bank deposits and through interest rates.", ex:"When the Fed raises interest rates to cool inflation, that is monetary policy."},
+  {h:"Congress manages fiscal policy", p:"p. 475", a:"Congress shapes the economy through tax and spending laws, unlike the Fed&rsquo;s control of money and interest rates.", ex:"A law that cuts income taxes or funds new highways is fiscal policy."},
+  {h:"Spending falls into two broad categories", p:"p. 477", a:"Entitlements are legally mandated payments, including interest on the national debt; discretionary spending is set each year through appropriations. The category tells you how much control Congress has each year.", ex:"Congress can trim the defense budget in one year&rsquo;s appropriations; it cannot skip interest owed on Treasury bonds."}
+ ],
+ review:[
+  ["Distinguish monetary policy from fiscal policy and name the institution primarily associated with each.", "Monetary = money supply, bank deposits and interest rates &mdash; the Federal Reserve. Fiscal = tax and spending laws &mdash; Congress (with the president)."],
+  ["What assumption underlies supply-side theory?", "That lower taxes and fewer regulations will stimulate the economy."],
+  ["Why is interest on the national debt categorized as an entitlement in the highlights?", "It is owed by law to the investors who hold Treasury bonds; Congress cannot decide each year not to pay it."],
+  ["Explain how discretionary spending differs from entitlements in how it is decided.", "Discretionary spending is set each year by Congress through appropriations. Entitlements are mandated by existing law and paid to everyone who qualifies unless the law itself is changed."],
+  ["Application: cut taxes and reduce regulations to stimulate growth &mdash; which theory, and fiscal or monetary?", "Supply-side theory. Because it works through taxes and regulation in law, it is fiscal policy, not monetary (his answer key)."],
+  ["Reading checkpoint: history of economic policy, the budget process, taxes, the debt.", "The guide says this material is limited and section 18-4 appears only in part. Read those pages before relying on this section."]
+ ],
+ checks:[
+  {n:"18.1", q:"Controlling the amount of money and interest rates is the work of:", o:["Fiscal policy","Monetary policy","Executive privilege","Judicial review"], a:1, e:"Monetary policy involves the money supply and interest rates."},
+  {n:"18.2", q:"Spending that Congress sets through the appropriations process is:", o:["An entitlement","Discretionary","A pocket veto","A signing statement"], a:1, e:"Discretionary spending is set through appropriations."},
+  {n:"18.3", q:"The belief that lower taxes and fewer regulations will stimulate the economy is:", o:["Containment","Isolationism","Supply-side theory","Polarization"], a:2, e:"That is supply-side theory."}
+ ]},
+/* ------------------------------------------------------------------------------------------ 19 */
+{id:"c19", nav:"Ch. 19 · Foreign Policy", title:"Chapter 19 &middot; Foreign and Military Policy",
+ head:{pages:"Assigned highlights: pp. 492&ndash;506 (limited excerpts)", question:"How do constitutional rules, worldviews, and polarization shape American foreign and military policy?",
+   goals:"Explain shared constitutional authority over foreign policy; describe how worldviews guide policy; define polarization; summarize the policy focus after 9/11."},
+ terms:[
+  ["Worldview","A broad outlook that shapes how leaders and citizens approach foreign policy; the chapter discusses four."],
+  ["Isolationism","The belief that the United States should withdraw from world affairs."],
+  ["Containment","A foreign policy worldview named in the highlights; the full definition is in the chapter. (Standard meaning: resisting the spread of a hostile power, as with the Soviet Union after World War II.)"],
+  ["Polarization","A deep and wide conflict over some government policy."]
+ ],
+ concepts:[
+  {h:"Foreign policy authority is shared", p:"p. 492", a:"The president is commander in chief, but Congress must authorize and fund the forces. The president appoints ambassadors, but the Senate must confirm them.", ex:"The president can send ships; only Congress can pay for them."},
+  {h:"Worldviews shape foreign policy", p:"p. 501", a:"The chapter presents four worldviews, including isolationism and containment. Each leads to different judgments about when and how the U.S. should act abroad.", ex:"An isolationist says stay out of a distant war; a containment view says stop an aggressor before it spreads."},
+  {h:"Polarization affects foreign policy", p:"p. 504", a:"Deep and wide conflict over policy makes it harder to agree on international priorities.", ex:"When the parties split sharply over a war, support for it can collapse after an election."},
+  {h:"Terrorism reshaped policy after 9/11", p:"p. 506", a:"Policy focused on combating the perpetrators of terrorism and on what to do with conquered nations that had harbored them.", ex:"After defeating a government that sheltered terrorists, the U.S. had to decide how to rebuild that country."}
+ ],
+ review:[
+  ["Explain how the Constitution divides foreign policy powers between the president and Congress.", "The president is commander in chief and appoints ambassadors and makes treaties. Congress must authorize and fund the armed forces, and the Senate confirms ambassadors and approves treaties."],
+  ["Define isolationism and explain how it differs from a policy of active engagement.", "Isolationism = the U.S. should withdraw from world affairs. Active engagement (such as containment) means taking part abroad to shape events and resist threats."],
+  ["What problem does polarization create for foreign policy?", "Deep, wide conflict over policy makes it hard to agree on priorities and to keep a steady course from one administration to the next."],
+  ["Identify two questions U.S. policy faced after the 9/11 attacks according to the highlights.", "How to combat the perpetrators of terrorism, and what to do with conquered nations that harbored them."],
+  ["Reading checkpoint: treaty powers, the other worldviews, terrorism.", "Not in the highlights. Wilson&rsquo;s four worldviews are usually given as isolationism, containment (anti-appeasement), disengagement (after Vietnam), and human rights. <b>Check the names in the book.</b> Treaties need two-thirds of the Senate (standard fact)."]
+ ],
+ checks:[
+  {n:"19.1", q:"Which statement reflects the constitutional context?", o:["Congress must authorize and fund the armed forces the president commands.","Ambassadors need no confirmation.","The president alone controls war funding.","The courts appoint ambassadors."], a:0, e:"Congress must authorize and fund the forces."},
+  {n:"19.2", q:"The belief that the United States should withdraw from world affairs is:", o:["Containment","Isolationism","Gridlock","Fiscal policy"], a:1, e:"That is isolationism."},
+  {n:"19.3", q:"A deep and wide conflict over a government policy is called:", o:["Polarization","Precedent","A pocket veto","Monetary policy"], a:0, e:"That is polarization."}
+ ]},
+/* ------------------------------------------------------------------------------------------ 20 */
+{id:"c20", nav:"Ch. 20 · Democracy Then and Now", title:"Chapter 20 &middot; American Democracy, Then and Now",
+ head:{pages:"Assigned highlights: pp. 518&ndash;529 (limited excerpts)", question:"How has American democracy changed since the Founding, and what do those changes mean for governing today?",
+   goals:"Compare the old and new political systems; explain the growth of interest groups and PACs; evaluate the consequences of government growth; connect constitutional stability to modern political conditions."},
+ terms:[
+  ["Incorporation","Extending almost all important Bill of Rights provisions to the states through the due process clause of the Fourteenth Amendment."],
+  ["Political action committee (PAC)","A committee that raises and spends political money; campaign finance laws and court rulings give thousands of PACs legal status and constitutional protection."],
+  ["Old party system","Parties dominated by state and local party leaders meeting in national conventions."],
+  ["New party system","Parties dominated by activists in primaries and caucuses."],
+  ["Government growth","The expansion of government activity and bureaucracy, whose consequences the chapter evaluates."]
+ ],
+ concepts:[
+  {h:"Rights have been extended to the states", p:"p. 520", a:"Almost all important provisions of the Bill of Rights now apply to the states through incorporation.", ex:"A state, not just Congress, must respect freedom of speech."},
+  {h:"Political resources are more widely distributed", p:"p. 521", a:"Interest groups have multiplied in number and variety, foundation money for causes has grown, and laws and court rulings protect thousands of PACs that raise and spend tens of millions of dollars.", ex:"A small cause today can raise money nationwide through its own PAC."},
+  {h:"The Constitution has changed little in form", p:"pp. 521, 529", a:"Only 27 amendments in more than 225 years, yet leaders govern under it while the whole world watches.", ex:"The same document written for thirteen states governs a nation of hundreds of millions."},
+  {h:"Party control has shifted", p:"p. 522", a:"The old system gave power to state and local leaders at conventions; the new system gives it to activists in primaries and caucuses.", ex:"A nominee is now chosen by primary voters, not by party bosses at the convention."},
+  {h:"Government growth has consequences", p:"p. 528", a:"Compared with Sweden, where taxes are nearly twice as high, U.S. taxes and bureaucracy may look different to their critics.", ex:"Someone who calls U.S. taxes crushing might rethink after seeing Swedish rates."}
+ ],
+ review:[
+  ["Explain what incorporation means and which amendment is central to it.", "Applying almost all of the Bill of Rights to the states, through the due process clause of the Fourteenth Amendment."],
+  ["Why have interest groups and PACs multiplied, according to the highlights?", "Political resources spread out: more groups, more foundation money for causes, and campaign finance laws and court rulings that gave thousands of PACs legal status and constitutional protection."],
+  ["Compare the old and new party systems in who controls nominations.", "Old: state and local party leaders at national conventions. New: activists who vote in primaries and caucuses."],
+  ["What point does the comparison with Sweden make about taxes and bureaucracy?", "Sweden&rsquo;s taxes are nearly twice as high, so critics of American taxes and bureaucracy may see them differently in comparison."],
+  ["Why does the fact that the Constitution has been amended only 27 times matter for modern governing?", "The framework is very stable, so most change has come another way (court interpretation, laws, practice) while leaders still work under the original design."],
+  ["Reading checkpoint: the Founding comparison, the new political system, government growth.", "The guide says this material is limited and the Sweden bureaucracy comparison is cut off. Read those pages in the book."],
+  ["Essay: parties, interest groups and campaign finance changed democracy while the framework stayed stable.", "Parties: power moved from convention leaders to primary activists. Interest groups and PACs: far more of them, protected by laws and court rulings. Money: tens of millions raised and spent. Stability: still only 27 amendments; change came through interpretation such as incorporation. Conclude: the rules stayed, the players changed."]
+ ],
+ checks:[
+  {n:"20.1", q:"In the new political system, party nominations are dominated by:", o:["State and local party leaders at conventions","Activists in primaries and caucuses","The Supreme Court","The Federal Reserve"], a:1, e:"Activists in primaries and caucuses dominate the new system."},
+  {n:"20.2", q:"How many amendments have been added to the Constitution, according to the highlights?", o:["10","17","27","37"], a:2, e:"27 amendments."},
+  {n:"20.3", q:"Applying the Bill of Rights to the states occurred largely through the:", o:["Due process clause of the Fourteenth Amendment","Electoral College","Pocket veto","Supply-side theory"], a:0, e:"Incorporation came through the Fourteenth Amendment&rsquo;s due process clause."}
+ ]}
+];
+
+APP.cross = {title:"Across chapters", theme:"Power is divided among institutions that check one another. The president, the courts, Congress and the Fed each hold distinct tools, and public opinion and politics shape how they are used. Be ready to explain a process, not just list terms.",
+ items:[
+  ["1. Checks and balances: judicial review (16) vs. the veto and executive orders (14).", "Judicial review lets courts void laws and executive acts, including executive orders. The veto lets the president block Congress (bill by bill, all or nothing). Executive orders act inside the executive branch but last only as long as the president allows or the courts permit &mdash; so the courts check them."],
+  ["2. Shared authority over appointments, treaties and war funding (14, 19).", "The president nominates and negotiates; the Senate confirms appointments and approves treaties; Congress authorizes and pays for the forces he commands. Each step needs another branch, so he cannot act alone for long."],
+  ["3. Appointments: selecting judges (14, 16), the litmus test, the Senate.", "Presidents pick judges who share their views (party predicts decisions), sometimes using a litmus test, which matters most for the Supreme Court. The Senate can reject a nominee for many reasons."],
+  ["4. Executive power: orders, signing statements and the travel ban decision (14).", "Reach: orders have the force of law; signing statements say how a law will be enforced or which parts he thinks unconstitutional. Limits: courts can block them, and the next president can undo them. The travel ban case shows both: a court test of a unilateral order."],
+  ["5. Policymaking tools: Congress, the Fed and the president (18).", "Congress: fiscal policy (taxes, spending, appropriations). The Fed: monetary policy (money, deposits, interest rates). The president: proposes budgets and signs or vetoes the laws."],
+  ["6. Divided government (14) vs. polarization (19).", "Both make agreement harder. Divided government is about which party holds which branch; polarization is deep conflict over policy, which can exist even under one party and spills into foreign policy."],
+  ["7. Welfare and the budget: Social Security and Medicare (17) as entitlements (18).", "They are entitlements: paid by law to everyone who qualifies, so Congress controls them only by changing the law, not in the yearly budget. Discretionary programs can be cut each year in appropriations."],
+  ["8. The general welfare clause (17) vs. activism and restraint (16).", "Both are fights over how broadly to read the Constitution: a broad or narrow reading of &ldquo;general welfare,&rdquo; and judges reading principles (activism) or only the text (restraint)."],
+  ["9. Presidents and programs: New Deal and Great Society (17) as agenda-setting (14).", "Roosevelt and Johnson each built a large program on many issues and used persuasion and popularity to pass it &mdash; examples of the president setting the national agenda."],
+  ["10. Parties and presidential selection (20, 14).", "Nominations moved from convention leaders to activists in primaries and caucuses, so candidates must win activists &mdash; one of the three audiences a president must persuade."],
+  ["11. PACs and interest groups (20) with judicial review (16) and who benefits (17).", "Court rulings (judicial review) and campaign finance laws protect thousands of PACs. More organized groups means more pressure over who benefits from programs and who is seen as deserving."],
+  ["12. Constitutional stability and change: only 27 amendments (20).", "Change came without amendments: judicial review and interpretation (16), incorporation of the Bill of Rights through the Fourteenth Amendment (20), and the shared use of war and treaty powers (19)."],
+  ["13. Extended essay: a major policy change with no majority, a court challenge, and falling popularity.", "Ch. 14: without a majority he must persuade; falling popularity means fewer bills pass; he may turn to executive orders or signing statements. Ch. 16: the court can strike down the order (judicial review), with precedent guiding it. Ch. 18 or 19: if it involves spending or war, Congress controls the money. Likely outcomes: a narrowed policy, delay, or reversal by the courts or the next president."]
+ ]};
+
+/* ================================================================ practice questions (written from his guide) */
+var QB = [
+/* ---- 14 ---- */
+{s:"c14",t:"mc",q:"Under which system is the chief executive chosen by the legislature rather than by voters?",a:"A parliamentary system",w:["A presidential system","A federal system","A confederal system"],e:"In a parliamentary system the legislature chooses the prime minister."},
+{s:"c14",t:"mc",q:"One party holds the White House while the other party controls the House. This is called:",a:"Divided government",w:["Gridlock","Polarization","An ad hoc structure"],e:"Divided government = different parties control the White House and one or both houses. Gridlock is the inability to act."},
+{s:"c14",t:"tf",q:"According to the highlights, divided government always produces more gridlock than unified government.",a:false,e:"Unified government is &ldquo;something of a myth&rdquo;; parties split by ideology and the branches are rivals, so gridlock happens either way."},
+{s:"c14",t:"tf",q:"A sitting member of Congress may not hold an executive office in the United States.",a:true,e:"Unlike parliamentary ministers, U.S. cabinet members cannot sit in Congress."},
+{s:"c14",t:"mc",q:"Which of these powers does the president share with the Senate?",a:"Making treaties and appointments",w:["Granting pardons","Serving as commander in chief","Issuing executive orders"],e:"Treaties and appointments need the Senate. Pardons, command and executive orders he uses alone."},
+{s:"c14",t:"mc",q:"According to the highlights, the president&rsquo;s greatest source of power lies in:",a:"Politics and public opinion",w:["The text of Article II","The cabinet departments","The veto and pocket veto"],e:"The highlights say politics and public opinion, not the Constitution."},
+{s:"c14",t:"mc",q:"How many electoral votes does a state have?",a:"One for each of its senators and representatives",w:["One for each of its representatives, plus three","Two for its senators, plus one per million residents","One for each of its senators and federal judges"],e:"Senators + representatives; the minimum is three, and D.C. has three."},
+{s:"c14",t:"mc",q:"No candidate wins a majority in the Electoral College. Who chooses the president?",a:"The House, with each state casting one vote",w:["The Senate, with each senator casting one vote","The House, with each member casting one vote","The electors, in a second round of voting"],e:"The House chooses from the leading candidates; one vote per state delegation."},
+{s:"c14",t:"mc",q:"A president gives a televised address urging voters to call Congress and back his health plan. This is best described as:",a:"Going public",w:["Executive privilege","A signing statement","An ad hoc structure"],e:"Appealing directly to the public to build support for a policy is going public.",ap:true},
+{s:"c14",t:"mc",q:"What did George C. Edwards III find about presidential speeches?",a:"They mostly reinforce views people already hold",w:["They mostly win over the president&rsquo;s opponents","They mostly raise the president&rsquo;s approval for months","They mostly matter only in foreign affairs"],e:"Speeches reinforce existing views more than they change them."},
+{s:"c14",t:"tf",q:"Other things equal, a more popular president sees a higher proportion of his bills pass.",a:true,e:"Popularity helps, though it is hard to predict and tends to decline."},
+{s:"c14",t:"tf",q:"Presidential popularity tends to rise steadily over a term.",a:false,e:"It tends to decline over time and is moved by events outside his control."},
+{s:"c14",t:"mc",q:"Congress passes a bill and adjourns five days later. The president never signs it. What happened?",a:"A pocket veto",w:["A veto message","A line-item veto","A signing statement"],e:"Not signed within 10 days before Congress adjourns = pocket veto.",ap:true},
+{s:"c14",t:"mc",q:"A president approves a spending bill but wants to strike one project from it. What does the highlights say?",a:"He cannot: he must accept or reject the whole bill",w:["He can, by sending a veto message on that line","He can, by issuing a pocket veto on that line","He can, if the Senate agrees within 10 days"],e:"Presidents do not have the line-item veto.",ap:true},
+{s:"c14",t:"mc",q:"A president tells his aides not to hand certain memos to a congressional committee. He is claiming:",a:"Executive privilege",w:["An executive order","A signing statement","The bully pulpit"],e:"Executive privilege = the asserted right to withhold information Congress wants.",ap:true},
+{s:"c14",t:"mc",q:"While signing a bill, a president issues a document saying one section is unconstitutional and how he will enforce the rest. This is:",a:"A signing statement",w:["A veto message","An executive order","Executive privilege"],e:"A signing statement shows what he thinks of the law and how it ought to be enforced.",ap:true},
+{s:"c14",t:"mc",q:"How long does an executive order last?",a:"As long as the president allows or the courts permit",w:["Until Congress votes to confirm or reject it within a year","For the full term of the president who issued it","Ten days, unless the Senate votes to extend it"],e:"Orders have the force of law but can be undone by a later president or blocked by courts."},
+{s:"c14",t:"mc",q:"Several aides, cabinet officers and committees all report straight to the president on different matters. This is:",a:"An ad hoc structure",w:["The Executive Office of the President","The cabinet","A parliamentary system"],e:"That is the definition of an ad hoc structure."},
+{s:"c14",t:"mc",q:"The Office of Management and Budget and the National Security Council belong to:",a:"The Executive Office of the President",w:["The White House Office staff","The cabinet departments","The Senate committees on security"],e:"Both are EOP agencies."},
+{s:"c14",t:"tf",q:"The cabinet is listed in Article II of the Constitution.",a:false,e:"The cabinet is not mentioned in the Constitution."},
+{s:"c14",t:"mc",q:"About how many people typically work in the White House Office?",a:"400 to 500",w:["40 to 50","1,500 to 2,000","15, one per department"],e:"The White House Office typically has about 400&ndash;500 people."},
+{s:"c14",t:"mc",q:"What does it take to remove a president from office?",a:"Impeachment by a House majority and conviction by two-thirds of the Senate",w:["Impeachment by two-thirds of the House and conviction by a Senate majority","Impeachment by the Senate and conviction by the Supreme Court","A vote of two-thirds of both houses on the same day"],e:"House impeaches by majority; Senate convicts by two-thirds."},
+{s:"c14",t:"mc",q:"Which amendment addresses presidential disability and succession?",a:"The Twenty-fifth",w:["The Twenty-second","The Fourteenth","The Eleventh"],e:"The Twenty-fifth Amendment."},
+{s:"c14",t:"mc",q:"Which president is linked with frequent vetoes and popular leadership in the highlights&rsquo; history of the office?",a:"Jackson",w:["Lincoln","Washington","Roosevelt"],e:"Jackson&rsquo;s vetoes and popular leadership; Lincoln is linked with wartime actions."},
+/* ---- 16 ---- */
+{s:"c16",t:"mc",q:"Who called the federal courts &ldquo;the least dangerous&rdquo; branch, and where?",a:"Hamilton, in Federalist No. 78",w:["Madison, in Federalist No. 51","Hamilton, in Federalist No. 10","Marshall, in his first opinion"],e:"Hamilton, Federalist No. 78."},
+{s:"c16",t:"mc",q:"Why did Hamilton think the courts were the least dangerous branch?",a:"They command neither the sword nor the purse",w:["Their judges are elected every six years","They can only hear diversity cases","Congress appoints and removes their judges"],e:"No army and no money: they rely on the other branches."},
+{s:"c16",t:"mc",q:"A judge says courts should apply only what the Constitution&rsquo;s words state or clearly imply. This judge favors:",a:"Judicial restraint",w:["Judicial activism","Judicial review","A litmus test"],e:"That is restraint. Activism reads broad principles amplified by a philosophy.",ap:true},
+{s:"c16",t:"mc",q:"A judge looks for the general principles behind the Constitution and applies them using a moral philosophy. This is:",a:"Judicial activism",w:["Judicial restraint","Following precedent","Diversity jurisdiction"],e:"That is the definition of activism.",ap:true},
+{s:"c16",t:"mc",q:"From 1789 until the Civil War, the Supreme Court focused mainly on:",a:"The relationship between the nation and the states",w:["The regulation of private business and property","The civil liberties of individual citizens","The war powers of the president and Congress"],e:"The early Court&rsquo;s main question was nation versus state."},
+{s:"c16",t:"mc",q:"Under John Marshall, the Court asserted that:",a:"National law is dominant and the Court decides what the Constitution means",w:["State law is dominant and Congress decides what the Constitution means","Corporations are protected by the Fourteenth Amendment","African Americans were not citizens"],e:"National supremacy and the Court as interpreter."},
+{s:"c16",t:"mc",q:"In Dred Scott (1857), Chief Justice Taney held that:",a:"African Americans were not citizens and the Missouri Compromise was unconstitutional",w:["Segregated public schools violated the equal protection clause","States could not tax a national bank created by Congress","Corporations were persons protected by the Fourteenth Amendment"],e:"Called perhaps the most disastrous judicial opinion ever."},
+{s:"c16",t:"tf",q:"The highlights describe the Court as reading the Fourteenth Amendment to protect corporations from unreasonable regulation.",a:true,e:"That reading led businesses to challenge regulations in court."},
+{s:"c16",t:"tf",q:"Article III of the Constitution creates the Supreme Court and the federal courts of appeals.",a:false,e:"Article III creates only the Supreme Court; Congress shapes the rest."},
+{s:"c16",t:"mc",q:"Judges of a constitutional court:",a:"Have constitutional protection and may not be fired",w:["Serve fixed ten-year terms set by Congress","Are chosen by the voters of the states they serve","May be removed by the president at any time"],e:"Article III courts: judges cannot be fired."},
+{s:"c16",t:"mc",q:"According to studies in the highlights, judges appointed by Democratic presidents are:",a:"More likely to reach liberal decisions",w:["More likely to reach conservative decisions","No different from Republican appointees","More likely to follow judicial restraint"],e:"Party predicts direction: Democrats more liberal, Republicans more conservative."},
+{s:"c16",t:"mc",q:"A litmus test matters most when selecting:",a:"Supreme Court nominees",w:["District court judges","State court judges","Cabinet secretaries"],e:"The highlights say the litmus test matters most for the Supreme Court."},
+{s:"c16",t:"mc",q:"A lawsuit claims a federal statute violates a treaty. This is a:",a:"Federal-question case",w:["Diversity case","State court case","Precedent case"],e:"Cases arising under the Constitution, federal laws or treaties are federal-question cases.",ap:true},
+{s:"c16",t:"mc",q:"A Florida resident sues a Georgia resident over a car sale. In federal court this is a:",a:"Diversity case",w:["Federal-question case","Constitutional case","Impeachment case"],e:"Citizens of different states = diversity.",ap:true},
+{s:"c16",t:"tf",q:"The dual court system means state and federal courts are separate, which complicates which cases federal courts hear.",a:true,e:"That is the dual court system."},
+{s:"c16",t:"mc",q:"Why does precedent matter, according to the highlights?",a:"It gives law stability and predictability",w:["It lets judges ignore earlier mistakes","It lets Congress overrule the courts","It decides which cases are federal"],e:"Earlier decisions make the law predictable."},
+{s:"c16",t:"mc",q:"Critics of court policymaking argue that judges:",a:"Lack expertise in areas like prisons, administration and the environment",w:["Cannot design remedies because Article III forbids it","Are bound to follow the president&rsquo;s executive orders","Have no power of judicial review over state laws"],e:"Critics point to judges&rsquo; lack of expertise; supporters point to the 1954 ruling."},
+{s:"c16",t:"mc",q:"Which is the highlights&rsquo; example of a constitutional amendment undoing a Supreme Court interpretation?",a:"The Eleventh Amendment",w:["The Fourteenth Amendment","The Twenty-fifth Amendment","The First Amendment"],e:"The Eleventh Amendment; such reversals are rare."},
+/* ---- 17 ---- */
+{s:"c17",t:"mc",q:"Where in the Constitution does Congress get the power to &ldquo;provide for the general Welfare&rdquo;?",a:"Article I, section 8",w:["Article II, section 2","Article III, section 1","The Tenth Amendment"],e:"The general welfare clause is in Article I, section 8."},
+{s:"c17",t:"tf",q:"The Constitution&rsquo;s defenders agreed from the start on what the general welfare clause allowed.",a:false,e:"They disagreed from the first about its meaning."},
+{s:"c17",t:"mc",q:"The largest early social welfare law was:",a:"The Social Security Act of 1935",w:["The Medicare Act of 1965","The Affordable Care Act","The Great Society Act of 1964"],e:"The Social Security Act of 1935, a New Deal cornerstone."},
+{s:"c17",t:"mc",q:"Which pairing is correct?",a:"New Deal &ndash; Roosevelt &ndash; Social Security",w:["New Deal &ndash; Johnson &ndash; Medicare","Great Society &ndash; Roosevelt &ndash; Medicare","Great Society &ndash; Johnson &ndash; Social Security"],e:"Roosevelt&rsquo;s New Deal: Social Security. Johnson&rsquo;s Great Society: Medicare."},
+{s:"c17",t:"tf",q:"The highlights say the war on poverty went far beyond the New Deal.",a:true,e:"Johnson&rsquo;s Great Society went far beyond the New Deal."},
+{s:"c17",t:"mc",q:"Which two are the largest federal social welfare programs?",a:"Social Security and Medicare",w:["Medicare and food stamps","Social Security and veterans&rsquo; benefits","Medicaid and the war on poverty"],e:"Social Security and Medicare."},
+{s:"c17",t:"mc",q:"A program pays benefits only to people whose income is below a set level. This contrasts with Social Security because it uses:",a:"A means test",w:["A litmus test","An entitlement test","A desert test"],e:"Benefits tied to income use a means test; Social Security goes to nearly everyone of a certain age.",ap:true},
+{s:"c17",t:"mc",q:"What is the first distinctive feature of the American welfare state in the highlights?",a:"Most Americans see eligibility as a matter of who deserves it",w:["Benefits are paid and designed only by the states","Programs are limited to people with the lowest incomes","Benefit levels were set by the Supreme Court in 1935"],e:"Who benefits depends on who is seen as deserving."},
+{s:"c17",t:"mc",q:"A national welfare program works differently in Ohio than in Texas because each state runs part of it. This illustrates:",a:"Federalism shaping social welfare policy",w:["The general welfare clause being struck down","The means test being dropped","Desert as the basis of eligibility"],e:"Federalism affects how national welfare policy is designed and carried out.",ap:true},
+{s:"c17",t:"tf",q:"Social Security and Medicare go to almost every citizen who has reached a certain age.",a:true,e:"That is how the highlights describe both programs."},
+/* ---- 18 ---- */
+{s:"c18",t:"mc",q:"Which institution sets monetary policy?",a:"The Federal Reserve",w:["Congress","The Treasury Department","The Office of Management and Budget"],e:"The Fed sets monetary policy; Congress handles fiscal policy."},
+{s:"c18",t:"mc",q:"Managing the economy through tax and spending laws is:",a:"Fiscal policy",w:["Monetary policy","Supply-side theory","Discretionary policy"],e:"Fiscal = taxes and spending laws."},
+{s:"c18",t:"mc",q:"The Fed lowers interest rates to encourage borrowing. This is:",a:"Monetary policy",w:["Fiscal policy","Supply-side theory","An entitlement"],e:"Money, deposits and interest rates = monetary policy.",ap:true},
+{s:"c18",t:"mc",q:"Congress passes a law cutting income taxes to boost spending. This is:",a:"Fiscal policy",w:["Monetary policy","Executive privilege","Containment"],e:"Tax law = fiscal policy.",ap:true},
+{s:"c18",t:"mc",q:"A plan cuts taxes and removes regulations to stimulate growth. Which theory, and which kind of policy?",a:"Supply-side theory; fiscal policy",w:["Supply-side theory; monetary policy","Containment; fiscal policy","Means testing; monetary policy"],e:"His key: supply-side, and fiscal because it works through taxes and regulation in law.",ap:true},
+{s:"c18",t:"mc",q:"Which of these is an entitlement?",a:"Interest owed to holders of Treasury bonds",w:["Next year&rsquo;s budget for federal highways","Funding Congress approves for a new embassy","This year&rsquo;s appropriation for national parks"],e:"Interest on the debt is legally owed, like Social Security and Medicare payments."},
+{s:"c18",t:"mc",q:"Spending not mandated by law but set by Congress each year through appropriations is:",a:"Discretionary spending",w:["Entitlement spending","Monetary spending","Means-tested spending"],e:"Discretionary spending goes through appropriations."},
+{s:"c18",t:"tf",q:"Congress can skip paying Social Security benefits in a given year simply by leaving them out of that year&rsquo;s appropriations.",a:false,e:"Entitlements are mandated by law; only changing the law changes them."},
+{s:"c18",t:"tf",q:"Food stamps and veterans&rsquo; benefits are listed with the entitlements.",a:true,e:"The guide lists Social Security, Medicare, veterans&rsquo; benefits, food stamps and interest on Treasury bonds."},
+/* ---- 19 ---- */
+{s:"c19",t:"mc",q:"The president appoints ambassadors, but:",a:"The Senate must confirm them",w:["The House must confirm them","The courts must approve them","Congress must fund each one by law"],e:"Appointment by the president, confirmation by the Senate."},
+{s:"c19",t:"mc",q:"Which statement about war powers is correct?",a:"The president commands the forces; Congress must authorize and fund them",w:["Congress commands the forces; the president must authorize and fund them","The president commands the forces and funds them without Congress","The Senate commands the forces in wartime; the House funds them"],e:"Shared authority: command vs. money."},
+{s:"c19",t:"mc",q:"How many worldviews does the chapter discuss?",a:"Four",w:["Two","Three","Six"],e:"Four, including isolationism and containment."},
+{s:"c19",t:"mc",q:"A senator argues the U.S. should stay out of foreign alliances and conflicts altogether. That is:",a:"Isolationism",w:["Containment","Polarization","Gridlock"],e:"Withdraw from world affairs = isolationism.",ap:true},
+{s:"c19",t:"mc",q:"Deep and wide conflict over a policy, which makes agreement on priorities harder, is:",a:"Polarization",w:["Divided government","Isolationism","Gridlock"],e:"That is polarization."},
+{s:"c19",t:"mc",q:"After 9/11, foreign and military policy focused on:",a:"Combating terrorists and deciding what to do with nations that harbored them",w:["Containing the Soviet Union and rebuilding Western Europe after the war","Withdrawing from world affairs and ending foreign alliances","Cutting the military budget and closing bases in other nations"],e:"Those are the two questions the highlights name."},
+{s:"c19",t:"tf",q:"Containment is one of the worldviews named in the highlights.",a:true,e:"Isolationism and containment are both named; the full list is in the chapter."},
+/* ---- 20 ---- */
+{s:"c20",t:"mc",q:"Incorporation applies the Bill of Rights to the states through:",a:"The due process clause of the Fourteenth Amendment",w:["The supremacy clause of Article VI","The general welfare clause of Article I","The reserved powers clause of the Tenth Amendment"],e:"Incorporation came through the Fourteenth Amendment&rsquo;s due process clause."},
+{s:"c20",t:"mc",q:"A state passes a law limiting speech, and the courts strike it down under the First Amendment. This is possible because of:",a:"Incorporation",w:["Judicial restraint","The Electoral College","Supply-side theory"],e:"Incorporation makes the Bill of Rights bind the states.",ap:true},
+{s:"c20",t:"mc",q:"What gave thousands of PACs legal status and constitutional protection?",a:"Campaign finance laws and court rulings",w:["Executive orders and signing statements","The national party conventions","The Federal Reserve"],e:"The highlights credit campaign finance laws and court rulings."},
+{s:"c20",t:"mc",q:"In the old party system, nominations were dominated by:",a:"State and local party leaders at national conventions",w:["Activists voting in primaries and caucuses","Interest groups and the PACs they fund","Members of Congress meeting in party caucus"],e:"Old = leaders at conventions. New = activists in primaries and caucuses."},
+{s:"c20",t:"tf",q:"The highlights say the number and variety of interest groups have increased enormously.",a:true,e:"Political resources are more widely distributed."},
+{s:"c20",t:"mc",q:"How many amendments has the Constitution received in more than 225 years?",a:"27",w:["17","10","33"],e:"Only 27."},
+{s:"c20",t:"mc",q:"The chapter compares U.S. taxes with Sweden&rsquo;s, where taxes are:",a:"Nearly twice as high",w:["About half as high","About the same","Nearly three times lower"],e:"Nearly twice as high, so U.S. critics may see their taxes differently."},
+{s:"c20",t:"tf",q:"In the new party system, state and local leaders choose nominees at national conventions.",a:false,e:"That was the old system; the new one is run by activists in primaries and caucuses."}
+];
+
+/* ================================================================ the study-guide engine
+   One engine for every exam page. The data file sets APP:
+     APP.id        localStorage prefix
+     APP.start     {intro, tables:[{h, rows:[[a,b]]}], go:[[label,"sec/n/kind"]], html}
+     APP.sections  [{id, nav, title, intro, head:{pages,question,goals}, html, terms:[[t,d]],
+                     concepts:[{h,p,a,ex}], review:[[q,a]], checks:[{n,q,o:[..],a,e}], flags:[..]}]
+     APP.cross     optional {title, theme, items:[[q,a]]} — shown as the last stop of the guide
+     QB            [{s, t:"mc"|"tf", q, a, w:[..], e, ap}]
+     APP.kinds     extra practice kinds [{id, label, make(sec, n)}] (questions built in code)
+     APP.mixKinds  ids of extra kinds that also feed "Mixed"
+     APP.tabs      extra tabs [{id, label, intro, render(root)}]                                 */
+
+/* ---------------------------------------------------------------- helpers */
+function $(s,r){ return (r||document).querySelector(s); }
+function $$(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function pick(a,n){ return shuffle(a).slice(0,n); }
+function strip(s){ return String(s).replace(/<[^>]+>/g,""); }
+var store = {
+  get:function(k){ try{ return localStorage.getItem(APP.id+"."+k); }catch(e){ return null; } },
+  set:function(k,v){ try{ localStorage.setItem(APP.id+"."+k, v); }catch(e){} }
+};
+var CORNERS = ['tl','tr','bl','br'].map(function(c){ return '<svg class="c '+c+'" aria-hidden="true"><use href="#corner"/></svg>'; }).join('');
+function divider(){ return '<div class="divider"><span>&#9670;</span></div>'; }
+var SEC = {}; APP.sections.forEach(function(s){ SEC[s.id] = s; });
+var SEC_IDS = APP.sections.map(function(s){ return s.id; });
+function secName(id){ return SEC[id] ? (SEC[id].nav || SEC[id].title) : ""; }
+
+/* ---- verdicts by grade: warm, plain, never a joke at the reader's expense ---- */
+var VERDICTS = [
+  {min:100, a:"Nothing left to fix here. Try a longer set or another section next.", t:["Flawless.","Perfect — every one.","Nothing to correct."]},
+  {min:85,  a:"Strong. The misses below are the whole job now.", t:["Strong.","Very well done.","Excellent work."]},
+  {min:70,  a:"A solid base, with a few real gaps. Read the misses, then take it again.", t:["Good work.","A solid pass.","Coming along nicely."]},
+  {min:50,  a:"About half. A pass through the study guide for these sections, then test again, will lift this quickly.", t:["Halfway there.","A fair start.","Keep going."]},
+  {min:0,   a:"It is easier to test once the material is in place — read the study guide first, then come back.", t:["A first pass.","Early days.","Begin with the study guide."]}
+];
+function verdictFor(p){
+  for(var i=0;i<VERDICTS.length;i++){ if(p >= VERDICTS[i].min){ var v = VERDICTS[i]; return {t:pick(v.t,1)[0], a:v.a}; } }
+  return {t:VERDICTS[4].t[0], a:VERDICTS[4].a};
+}
+
+/* ---------------------------------------------------------------- questions */
+function fromQB(b, i){
+  var q = {key:"q"+i, s:b.s, ap:!!b.ap, kind:b.t, text:b.q, explain:b.e};
+  if(b.t === "tf"){
+    q.opts = [{html:"True", ok:b.a === true, cls:"tf"}, {html:"False", ok:b.a === false, cls:"tf"}];
+    q.miss = strip(b.q) + " — <b>" + (b.a ? "True" : "False") + "</b>";
+  } else {
+    q.opts = shuffle([{html:b.a, ok:true}].concat(b.w.map(function(w){ return {html:w, ok:false}; })));
+    q.miss = strip(b.q) + " — <b>" + b.a + "</b>";
+  }
+  return q;
+}
+var CHECKS = [];
+APP.sections.forEach(function(s){ (s.checks || []).forEach(function(c){ CHECKS.push({s:s.id, c:c}); }); });
+function fromCheck(x, i){
+  var c = x.c;
+  return {key:"c"+i, s:x.s, kind:"mc", pc:c.n, fixed:true, text:c.q,
+    opts:c.o.map(function(o, j){ return {html:o, ok:j === c.a}; }),
+    explain:c.e, miss:strip(c.q) + " — <b>" + c.o[c.a] + "</b>"};
+}
+function inSec(sec){ return function(s){ return sec === "all" || s === sec; }; }
+function kindDef(id){ return (APP.kinds || []).filter(function(k){ return k.id === id; })[0]; }
+/* spread a pool across sections so a short set still visits every one */
+function spread(pool, n){
+  var by = {}, order = [];
+  shuffle(pool).forEach(function(q){ if(!by[q.s]){ by[q.s] = []; order.push(q.s); } by[q.s].push(q); });
+  order = shuffle(order);
+  var out = [], k = 0;
+  while(out.length < n && order.some(function(s){ return by[s].length; })){
+    var s = order[k % order.length]; if(by[s].length) out.push(by[s].shift()); k++;
+  }
+  return shuffle(out);
+}
+function practiceQuestions(cfg){
+  var sec = cfg.sec || "all", n = cfg.n === 0 ? 0 : (cfg.n || 10), kind = cfg.kind || "all";
+  var ok = inSec(sec), pool = [];
+  if(kind === "pc"){
+    CHECKS.forEach(function(x, i){ if(ok(x.s)) pool.push(fromCheck(x, i)); });
+    return n ? pool.slice(0, n) : pool;
+  }
+  var kd = kindDef(kind);
+  if(kd){ pool = kd.make(sec, n || 9999) || []; return n ? shuffle(pool).slice(0, n) : shuffle(pool); }
+  QB.forEach(function(b, i){
+    if(!ok(b.s)) return;
+    if(kind === "mc" && b.t !== "mc") return;
+    if(kind === "tf" && b.t !== "tf") return;
+    if(kind === "ap" && !b.ap) return;
+    pool.push(fromQB(b, i));
+  });
+  if(kind === "all"){
+    CHECKS.forEach(function(x, i){ if(ok(x.s) && Math.random() < 0.5) pool.push(fromCheck(x, i)); });
+    (APP.mixKinds || []).forEach(function(id){
+      var d = kindDef(id); if(!d || (d.when && !d.when(sec))) return;
+      var extra = d.make(sec, 6) || [];
+      pool = pool.concat(sec === "all" ? pick(extra, Math.max(2, Math.round((n || 20) / 6))) : extra);
+    });
+  }
+  if(!n) return shuffle(pool);
+  return sec === "all" ? spread(pool, n) : shuffle(pool).slice(0, n);
+}
+function kindsFor(sec){
+  var ok = inSec(sec), list = [["all","Mixed"]];
+  if(QB.some(function(b){ return ok(b.s) && b.t === "mc"; })) list.push(["mc","Multiple choice"]);
+  if(QB.some(function(b){ return ok(b.s) && b.t === "tf"; })) list.push(["tf","True / false"]);
+  if(QB.some(function(b){ return ok(b.s) && b.ap; })) list.push(["ap","Apply it"]);
+  (APP.kinds || []).forEach(function(k){ if(!k.when || k.when(sec)) list.push([k.id, k.label]); });
+  if(CHECKS.some(function(x){ return ok(x.s); })) list.push(["pc", APP.pcLabel || "His practice check"]);
+  return list;
+}
+
+/* ---- the pure parts can be tested outside a browser ---- */
+if(typeof window === "undefined"){
+  module.exports = {APP:APP, QB:QB, SEC:SEC, SEC_IDS:SEC_IDS, CHECKS:CHECKS, VERDICTS:VERDICTS,
+    fromQB:fromQB, fromCheck:fromCheck, practiceQuestions:practiceQuestions, kindsFor:kindsFor, verdictFor:verdictFor};
+  return;
+}
+
+/* ---------------------------------------------------------------- flashcards */
+function makeCards(root){
+  root.innerHTML =
+    '<div class="flashWrap"><div class="flash"><div class="flashInner">'+
+      '<div class="face front card-corners">'+CORNERS+'<div class="fc"></div></div>'+
+      '<div class="face back card-corners">'+CORNERS+'<div class="fc"></div></div>'+
+    '</div></div>'+
+    '<div class="progress"><i style="width:0"></i></div><p class="counter"></p>'+
+    '<div class="toolbar tight"><button class="btn prev" type="button">&lsaquo; Prev</button><button class="btn primary flip" type="button">Flip</button><button class="btn next" type="button">Next &rsaquo;</button></div></div>';
+  var deck = [], idx = 0;
+  var flash = $(".flash", root), fF = $(".face.front .fc", root), fB = $(".face.back .fc", root), bar = $(".progress i", root), counter = $(".counter", root);
+  function render(){
+    if(!deck.length) return;
+    var d = deck[idx]; fF.innerHTML = d.front; fB.innerHTML = d.back;
+    counter.textContent = (idx+1) + " of " + deck.length;
+    bar.style.width = ((idx+1) / deck.length * 100) + "%";
+  }
+  function unflip(){
+    if(!flash.classList.contains("flipped")) return;
+    flash.classList.add("noanim"); flash.classList.remove("flipped");
+    void flash.offsetWidth; flash.classList.remove("noanim");
+  }
+  function go(step){ unflip(); idx = (idx + step + deck.length) % deck.length; render(); }
+  function flip(){ flash.classList.toggle("flipped"); }
+  flash.addEventListener("click", flip);
+  $(".flip", root).addEventListener("click", flip);
+  $(".next", root).addEventListener("click", function(){ go(1); });
+  $(".prev", root).addEventListener("click", function(){ go(-1); });
+  return {
+    load:function(d){ deck = d; idx = 0; unflip(); render(); },
+    keys:function(e){
+      if(e.key === "ArrowRight"){ go(1); return true; }
+      if(e.key === "ArrowLeft"){ go(-1); return true; }
+      if(e.key === " " || e.key === "Spacebar"){ flip(); return true; }
+      return false;
+    }
+  };
+}
+
+/* ---------------------------------------------------------------- quiz */
+function makeQuiz(root, gen){
+  var qs = [], qi = 0, score = 0, missed = [], answered = false, started = false;
+  function start(list){
+    qs = (list || gen()).map(function(q){ var c = {}; for(var k in q) c[k] = q[k]; delete c.got;
+      if(c.kind !== "tf" && !c.fixed) c.opts = shuffle(c.opts); return c; });
+    qi = 0; score = 0; missed = []; started = true; render();
+  }
+  function shell(){
+    if(!$(".dots", root)) root.innerHTML = '<div class="quizWrap"><div class="dots"></div><div class="qbody"></div></div>';
+    return $(".qbody", root);
+  }
+  function dots(){
+    var d = $(".dots", root); d.innerHTML = "";
+    if(qs.length > 40) return;
+    qs.forEach(function(q, i){
+      var s = document.createElement("i");
+      if(q.got === true) s.className = "ok"; else if(q.got === false) s.className = "no"; else if(i === qi) s.className = "on";
+      d.appendChild(s);
+    });
+  }
+  function tagFor(q){
+    var t = q.tag || (q.ap ? "Apply it" : (q.kind === "tf" ? "True or false" : "Multiple choice"));
+    return '<span class="qtag">'+t+'</span>' + (q.pc ? '<span class="qtag real">Study guide &middot; '+q.pc+'</span>' : '');
+  }
+  function render(){
+    var body = shell(); dots();
+    if(!qs.length){ body.innerHTML = '<p class="hint">No questions of this kind here yet. Pick another kind or section.</p>'; return; }
+    if(qi >= qs.length){ results(); return; }
+    var q = qs[qi]; answered = false;
+    body.innerHTML =
+      '<div class="qcard card-corners">'+CORNERS+
+        '<div class="qnum">Question '+(qi+1)+' of '+qs.length+(q.s && SEC[q.s] ? ' &middot; '+secName(q.s) : '')+'</div>'+
+        '<div style="text-align:center;margin-top:10px">'+tagFor(q)+'</div>'+
+        '<p class="qtext">'+q.text+'</p>'+
+        '<div class="opts'+(q.kind === "tf" ? " two" : "")+'"></div><p class="feedback"></p>'+
+        '<div class="qfoot"><button class="btn primary next" type="button" hidden>Next &rsaquo;</button></div>'+
+      '</div>';
+    var wrap = $(".opts", body);
+    q.opts.forEach(function(o, i){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "opt " + (o.cls || "");
+      b.innerHTML = '<span class="k">'+(i+1)+'</span>' + o.html;
+      b.addEventListener("click", function(){ answer(o, b); });
+      wrap.appendChild(b);
+    });
+    $(".next", body).addEventListener("click", function(){ qi++; render(); });
+  }
+  function answer(o, node){
+    if(answered) return;
+    var q = qs[qi], body = $(".qbody", root);
+    $$(".opt", body).forEach(function(b, i){ b.disabled = true; if(q.opts[i].ok) b.classList.add("correct"); });
+    if(!o.ok) node.classList.add("wrong");
+    q.got = !!o.ok; answered = true;
+    if(o.ok){ score++; $(".feedback", body).innerHTML = "<b>Correct.</b> " + q.explain; }
+    else { missed.push(q); $(".feedback", body).innerHTML = "<b>Not this one.</b> " + q.explain; }
+    dots();
+    var nb = $(".next", body); nb.hidden = false; nb.textContent = (qi === qs.length-1) ? "See results" : "Next"; nb.focus();
+  }
+  function results(){
+    var body = $(".qbody", root);
+    var pct = qs.length ? Math.round(score / qs.length * 100) : 0, v = verdictFor(pct);
+    var html = '<div class="result card-corners">'+CORNERS+'<div class="big">'+score+'/'+qs.length+'</div><div class="rsub">'+pct+' percent</div>'+
+      '<h3 style="font-family:var(--serif);font-weight:400;font-size:26px;margin:16px 0 0">'+v.t+'</h3><p class="verdict">'+v.a+'</p>';
+    var rows = SEC_IDS.map(function(id){
+      var mine = qs.filter(function(q){ return q.s === id; }); if(!mine.length) return "";
+      var ok = mine.filter(function(q){ return q.got; }).length;
+      return '<tr><td>'+secName(id)+'</td><td style="text-align:right;font-variant-numeric:tabular-nums">'+ok+' / '+mine.length+'</td></tr>';
+    }).join("");
+    if(rows) html += '<div style="max-width:440px;margin:22px auto 0"><table class="ga-tbl"><tbody>'+rows+'</tbody></table></div>';
+    if(missed.length) html += '<div class="misslist">' + missed.map(function(q){ return '<div><span class="g">'+q.miss+'</span><span class="t">'+q.explain+'</span></div>'; }).join("") + '</div>';
+    html += '<div class="toolbar" style="margin:26px 0 0"><button class="btn primary again" type="button">New set</button>'+
+            (missed.length ? '<button class="btn missed" type="button">Practice the misses</button>' : '')+'</div></div>';
+    body.innerHTML = html;
+    $(".again", body).addEventListener("click", function(){ start(null); });
+    if($(".missed", body)){ var m = missed.slice(); $(".missed", body).addEventListener("click", function(){ start(m); }); }
+    dots();
+  }
+  return {
+    start:start,
+    ensure:function(){ if(!started) start(null); },
+    keys:function(e){
+      var body = $(".qbody", root); if(!body) return false;
+      if(/^[1-9]$/.test(e.key)){ var b = $$(".opt", body)[parseInt(e.key,10)-1]; if(b && !b.disabled){ b.click(); return true; } }
+      else if(e.key === "Enter"){ var nb = $(".next", body); if(nb && !nb.hidden){ nb.click(); return true; } }
+      return false;
+    }
+  };
+}
+
+/* ---------------------------------------------------------------- the three main views */
+function segHtml(attr, val, list){
+  return '<div class="seg" data-q="'+attr+'">'+list.map(function(o){ return '<button type="button" data-v="'+o[0]+'" aria-pressed="'+(String(o[0]) === String(val))+'">'+o[1]+'</button>'; }).join("")+'</div>';
+}
+function tableHtml(rows, head){
+  return '<div class="tblwrap"><table class="ga-tbl">'+(head ? '<thead><tr>'+head.map(function(h){ return '<th>'+h+'</th>'; }).join("")+'</tr></thead>' : '')+
+    '<tbody>'+rows.map(function(r){ return '<tr>'+r.map(function(c, i){ return '<td'+(i === 0 && r.length === 2 ? ' class="k"' : '')+'>'+c+'</td>'; }).join("")+'</tr>'; }).join("")+'</tbody></table></div>';
+}
+function wireGo(root){
+  $$("[data-go]", root).forEach(function(b){
+    b.addEventListener("click", function(){ var p = b.getAttribute("data-go").split("/"); startPractice({sec:p[0], n:parseInt(p[1], 10), kind:p[2]}); });
+  });
+  $$("[data-open]", root).forEach(function(b){
+    b.addEventListener("click", function(){ guideAt = b.getAttribute("data-open"); store.set("guide", guideAt); showTab("guide"); });
+  });
+}
+
+function renderStart(){
+  var S = APP.start, root = $("#startRoot");
+  root.innerHTML = '<div class="ga-sec"><h2>'+(S.title || "Start here")+'</h2>'+divider()+
+    '<p class="lead-in">'+S.intro+'</p>'+(S.html || '')+
+    (S.tables || []).map(function(t){ return '<h3>'+t.h+'</h3>'+(t.note ? '<p class="lead-in">'+t.note+'</p>' : '')+tableHtml(t.rows, t.head); }).join("")+
+    (S.after || '')+
+    '<div class="ga-go">'+(S.go || []).map(function(g, i){ return '<button class="btn'+(i === 0 ? ' primary' : '')+'" type="button" '+(g[1].indexOf("open:") === 0 ? 'data-open="'+g[1].slice(5)+'"' : 'data-go="'+g[1]+'"')+'>'+g[0]+'</button>'; }).join("")+'</div></div>';
+  wireGo(root);
+  if(APP.afterStart) APP.afterStart(root);
+}
+
+function sectionHtml(s){
+  var h = '<div class="ga-sec" id="sec-'+s.id+'"><h2>'+s.title+'</h2>'+divider();
+  if(s.head) h += '<div class="ga-box">'+(s.head.pages ? '<h4>'+s.head.pages+'</h4>' : '')+
+    (s.head.question ? '<p><b>Central question:</b> '+s.head.question+'</p>' : '')+(s.head.goals ? '<p><b>Learning goals:</b> '+s.head.goals+'</p>' : '')+'</div>';
+  if(s.intro) h += '<p class="lead-in">'+s.intro+'</p>';
+  if(s.html) h += s.html;
+  if(s.terms && s.terms.length) h += '<h3>'+(s.termsTitle || "Key terms")+'</h3>'+tableHtml(s.terms);
+  if(s.concepts && s.concepts.length) h += '<h3>'+(s.conceptsTitle || "Core concepts")+'</h3>'+s.concepts.map(function(k, i){
+    return '<div class="ga-box"><h4>'+(s.noNumbers ? '' : (i+1)+'. ')+k.h+(k.p ? ' <span>('+k.p+')</span>' : '')+'</h4><p>'+k.a+'</p>'+(k.ex ? '<p class="ex"><b>Example.</b> '+k.ex+'</p>' : '')+'</div>';
+  }).join("");
+  if(s.htmlAfter) h += s.htmlAfter;
+  if(s.review && s.review.length) h += '<h3>'+(s.reviewTitle || "Review and application")+'</h3><p class="lead-in">Say your answer first, then open it.</p>'+
+    s.review.map(function(r){ return '<details class="ga-rv"><summary>'+r[0]+'</summary><div class="ga-a">'+r[1]+'</div></details>'; }).join("");
+  if(s.checks && s.checks.length) h += '<h3>'+(APP.pcTitle || "Practice check")+'</h3>'+s.checks.map(function(p){
+    return '<details class="ga-rv"><summary><b>'+p.n+'</b>&nbsp; '+p.q+'</summary><div class="ga-a"><ol type="A">'+p.o.map(function(o, j){ return '<li'+(j === p.a ? ' class="ok"' : '')+'>'+o+'</li>'; }).join("")+'</ol><p><b>Answer: '+"ABCDE"[p.a]+'.</b> '+p.e+'</p></div></details>';
+  }).join("");
+  if(s.flags && s.flags.length) h += '<div class="ga-box flag"><h4>Check the reading</h4>'+s.flags.map(function(f){ return '<p>'+f+'</p>'; }).join("")+'</div>';
+  if(QB.some(function(b){ return b.s === s.id; }) || CHECKS.some(function(x){ return x.s === s.id; }))
+    h += '<div class="ga-go"><button class="btn primary" type="button" data-go="'+s.id+'/0/all">Practice: '+(s.nav || s.title)+'</button></div>';
+  return h + '</div>';
+}
+var STOPS = SEC_IDS.concat(APP.cross ? ["x"] : []);
+var guideAt = store.get("guide"); if(STOPS.indexOf(guideAt) < 0) guideAt = STOPS[0];
+function stopName(id){ return id === "x" ? APP.cross.title : secName(id); }
+function renderGuide(){
+  var root = $("#guideRoot");
+  var at = STOPS.indexOf(guideAt), prev = STOPS[at-1], next = STOPS[at+1];
+  var body;
+  if(guideAt === "x"){
+    var X = APP.cross;
+    body = '<div class="ga-sec"><h2>'+X.title+'</h2>'+divider()+(X.theme ? '<p class="lead-in">'+X.theme+'</p>' : '')+(X.html || '')+
+      (X.items || []).map(function(r){ return '<details class="ga-rv"><summary>'+r[0]+'</summary><div class="ga-a">'+r[1]+'</div></details>'; }).join("")+'</div>';
+  } else body = sectionHtml(SEC[guideAt]);
+  root.innerHTML =
+    '<div class="ga-pick"><span class="label">Section</span><select id="guideSel" aria-label="Section">'+STOPS.map(function(id, i){ return '<option value="'+id+'"'+(id === guideAt ? ' selected' : '')+'>'+(i+1)+'. '+stopName(id)+'</option>'; }).join("")+'</select></div>'+
+    '<p class="ga-count">'+(at+1)+' of '+STOPS.length+'</p>'+body+
+    '<div class="ga-nav">'+(prev ? '<button class="btn" type="button" data-to="'+prev+'">&lsaquo; '+stopName(prev)+'</button>' : '<span></span>')+
+    (next ? '<button class="btn" type="button" data-to="'+next+'">'+stopName(next)+' &rsaquo;</button>' : '')+'</div>';
+  var go = function(v){ guideAt = v; store.set("guide", v); renderGuide(); var t = $("#tab-guide"); if(t && t.scrollIntoView) t.scrollIntoView({block:"start"}); };
+  $("#guideSel").addEventListener("change", function(){ go(this.value); });
+  $$("[data-to]", root).forEach(function(b){ b.addEventListener("click", function(){ go(b.getAttribute("data-to")); }); });
+  wireGo(root);
+  if(APP.afterGuide) APP.afterGuide(root, guideAt);
+}
+
+var pCfg = {sec:"all", n:15, kind:"all"};
+try{ var sv = JSON.parse(store.get("practice") || "null"); if(sv && sv.sec) pCfg = sv; }catch(e){}
+var quiz = null;
+function renderSetup(){
+  var set = $("#practiceSet");
+  if(STOPS.indexOf(pCfg.sec) < 0 && pCfg.sec !== "all") pCfg.sec = "all";
+  var kinds = kindsFor(pCfg.sec);
+  if(!kinds.some(function(k){ return k[0] === pCfg.kind; })) pCfg.kind = "all";
+  set.innerHTML =
+    '<div class="row"><span class="label">Section</span><select id="pSec" aria-label="Section"><option value="all">All sections</option>'+
+      SEC_IDS.map(function(id){ return '<option value="'+id+'"'+(id === pCfg.sec ? ' selected' : '')+'>'+secName(id)+'</option>'; }).join("")+'</select></div>'+
+    '<div class="row"><span class="label">Length</span>'+segHtml("n", pCfg.n, [[10,"10"],[15,"15"],[25,"25"],[0,"All"]])+'</div>'+
+    '<div class="row"><span class="label">Kind</span>'+segHtml("kind", pCfg.kind, kinds)+'</div>';
+  $("#pSec").addEventListener("change", function(){ pCfg.sec = this.value; startPractice(pCfg); });
+  $$('#practiceSet .seg').forEach(function(seg){
+    seg.addEventListener("click", function(e){
+      var b = e.target.closest ? e.target.closest("button[data-v]") : null; if(!b) return;
+      var k = seg.getAttribute("data-q"), v = b.getAttribute("data-v");
+      pCfg[k] = k === "n" ? parseInt(v, 10) : v; startPractice(pCfg);
+    });
+  });
+}
+function startPractice(cfg){
+  if(cfg) pCfg = {sec:String(cfg.sec), n:cfg.n, kind:cfg.kind};
+  store.set("practice", JSON.stringify(pCfg));
+  renderSetup();
+  if(!quiz) quiz = makeQuiz($("#practiceQuiz"), function(){ return practiceQuestions(pCfg); });
+  quiz.start(null);
+  if(currentTab !== "practice") showTab("practice", true);
+}
+
+/* ---------------------------------------------------------------- tabs */
+var TABS = ["start","guide","practice"].concat((APP.tabs || []).map(function(t){ return t.id; }));
+var currentTab = "start", rendered = {}, KEYS = {};
+KEYS.practice = function(e){ return quiz ? quiz.keys(e) : false; };
+(APP.tabs || []).forEach(function(t){ if(t.keys) KEYS[t.id] = t.keys; });
+function showTab(id, noRender){
+  currentTab = id;
+  $$(".topic-btn").forEach(function(b){ b.setAttribute("aria-selected", String(b.getAttribute("data-topic") === id)); });
+  $$(".topic").forEach(function(s){ s.hidden = (s.id !== "tab-"+id); });
+  if(id === "start" && !rendered.start){ renderStart(); rendered.start = 1; }
+  if(id === "guide") renderGuide();
+  if(id === "practice" && !noRender){ if(!quiz) startPractice(pCfg); }
+  (APP.tabs || []).forEach(function(t){ if(t.id === id && !rendered[id]){ t.render($("#"+id+"Root")); rendered[id] = 1; } });
+  store.set("tab", id);
+}
+(function buildShell(){
+  var nav = $(".topics"), main = $("main");
+  var labels = [["start","Start here"],["guide","The study guide"],["practice","Practice"]].concat((APP.tabs || []).map(function(t){ return [t.id, t.label]; }));
+  if(APP.tabOrder) labels.sort(function(a, b){ return APP.tabOrder.indexOf(a[0]) - APP.tabOrder.indexOf(b[0]); });
+  nav.innerHTML = labels.map(function(l){ return '<button class="topic-btn" role="tab" type="button" data-topic="'+l[0]+'" aria-selected="false">'+l[1]+'</button>'; }).join("");
+  var intros = APP.intros || {};
+  main.innerHTML =
+    '<section class="topic" id="tab-start" hidden>'+(intros.start ? '<p class="intro">'+intros.start+'</p>' : '')+'<div id="startRoot"></div></section>'+
+    '<section class="topic" id="tab-guide" hidden>'+(intros.guide ? '<p class="intro">'+intros.guide+'</p>' : '')+'<div id="guideRoot"></div></section>'+
+    '<section class="topic" id="tab-practice" hidden>'+(intros.practice ? '<p class="intro">'+intros.practice+'</p>' : '')+
+      '<p class="hint">Keys <kbd>1</kbd>&ndash;<kbd>4</kbd> answer, <kbd>Enter</kbd> moves on.</p><div class="qset" id="practiceSet"></div><div id="practiceQuiz"></div></section>'+
+    (APP.tabs || []).map(function(t){ return '<section class="topic" id="tab-'+t.id+'" hidden>'+(t.intro ? '<p class="intro">'+t.intro+'</p>' : '')+'<div id="'+t.id+'Root"></div></section>'; }).join("");
+  $$(".topic-btn").forEach(function(b){
+    b.addEventListener("click", function(){ showTab(b.getAttribute("data-topic")); var t = $(".topics"); if(t && window.scrollTo) window.scrollTo({top:t.offsetTop - 8, behavior:"smooth"}); });
+  });
+})();
+document.addEventListener("keydown", function(e){
+  var t = e.target, tag = (t && t.tagName) || "";
+  if(/INPUT|TEXTAREA|SELECT/.test(tag)) return;
+  if(tag === "BUTTON" && (e.key === " " || e.key === "Enter")) return;
+  var h = KEYS[currentTab];
+  if(!h){ var td = (APP.tabs || []).filter(function(x){ return x.id === currentTab; })[0]; h = td && td.keys; }
+  if(h && h(e)) e.preventDefault();
+});
+(function(){
+  var t = store.get("tab");
+  showTab(t && TABS.indexOf(t) >= 0 ? t : "start");
+})();
+
+/* ---- offline copy: the service worker keeps the page on the phone ---- */
+if("serviceWorker" in navigator && /^https?:/.test(location.protocol)){
+  navigator.serviceWorker.register("sw.js").catch(function(){});
+}
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "PAC Exam 3 — Study Guide",
+  "short_name": "PAC Exam 3",
+  "description": "Wilson chapters 14 and 16–20: the professor's Exam 3 study guide with answers and practice.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#f5f1e8",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
