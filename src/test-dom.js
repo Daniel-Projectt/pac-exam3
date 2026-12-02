@@ -48,6 +48,8 @@ ok($("#guideSel").selectedIndex === 1, "select jumps to stop 2");
 var pb = $("#guideRoot [data-go]");
 if(pb){ click(pb); ok(visible("tab-practice"), "guide practice button opens Practice"); ok($$("#practiceQuiz .opt").length >= 2, "a question is on screen"); }
 
+var hasPractice = !!d.querySelector(".topic-btn[data-topic=\"practice\"]");
+if(hasPractice){
 /* practice: run a full set, answering wrong on purpose every third question */
 function runSet(label){
   var guard = 0, answered = 0;
@@ -85,6 +87,7 @@ secVals.forEach(function(v){
 var missBtn = $("#practiceQuiz .missed");
 if(missBtn){ click(missBtn); ok($$("#practiceQuiz .opt").length >= 2, "Practice the misses starts a set"); }
 
+}
 /* start-page buttons */
 click($('.topic-btn[data-topic="start"]'));
 $$("#startRoot [data-go]").forEach(function(b, i){

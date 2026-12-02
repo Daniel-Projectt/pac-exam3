@@ -290,7 +290,7 @@ function sectionHtml(s){
     return '<details class="ga-rv"><summary><b>'+p.n+'</b>&nbsp; '+p.q+'</summary><div class="ga-a"><ol type="A">'+p.o.map(function(o, j){ return '<li'+(j === p.a ? ' class="ok"' : '')+'>'+o+'</li>'; }).join("")+'</ol><p><b>Answer: '+"ABCDE"[p.a]+'.</b> '+p.e+'</p></div></details>';
   }).join("");
   if(s.flags && s.flags.length) h += '<div class="ga-box flag"><h4>Check the reading</h4>'+s.flags.map(function(f){ return '<p>'+f+'</p>'; }).join("")+'</div>';
-  if(QB.some(function(b){ return b.s === s.id; }) || CHECKS.some(function(x){ return x.s === s.id; }))
+  if(HIDE.indexOf("practice") < 0 && (QB.some(function(b){ return b.s === s.id; }) || CHECKS.some(function(x){ return x.s === s.id; })))
     h += '<div class="ga-go"><button class="btn primary" type="button" data-go="'+s.id+'/0/all">Practice: '+(s.nav || s.title)+'</button></div>';
   return h + '</div>';
 }
@@ -350,7 +350,8 @@ function startPractice(cfg){
 }
 
 /* ---------------------------------------------------------------- tabs */
-var TABS = ["start","guide","practice"].concat((APP.tabs || []).map(function(t){ return t.id; }));
+var HIDE = APP.hideTabs || [];
+var TABS = ["start","guide","practice"].filter(function(t){ return HIDE.indexOf(t) < 0; }).concat((APP.tabs || []).map(function(t){ return t.id; }));
 var currentTab = "start", rendered = {}, KEYS = {};
 KEYS.practice = function(e){ return quiz ? quiz.keys(e) : false; };
 (APP.tabs || []).forEach(function(t){ if(t.keys) KEYS[t.id] = t.keys; });
@@ -367,6 +368,7 @@ function showTab(id, noRender){
 (function buildShell(){
   var nav = $(".topics"), main = $("main");
   var labels = [["start","Start here"],["guide","The study guide"],["practice","Practice"]].concat((APP.tabs || []).map(function(t){ return [t.id, t.label]; }));
+  labels = labels.filter(function(l){ return HIDE.indexOf(l[0]) < 0; });
   if(APP.tabOrder) labels.sort(function(a, b){ return APP.tabOrder.indexOf(a[0]) - APP.tabOrder.indexOf(b[0]); });
   nav.innerHTML = labels.map(function(l){ return '<button class="topic-btn" role="tab" type="button" data-topic="'+l[0]+'" aria-selected="false">'+l[1]+'</button>'; }).join("");
   var intros = APP.intros || {};

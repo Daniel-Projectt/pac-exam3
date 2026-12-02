@@ -53,14 +53,15 @@ QB.forEach(function(b, i){
   }
 });
 console.log("questions: " + QB.length + " (" + mc + " multiple choice, " + tfAll + " true/false, " + tfTrue + " true); right answer clearly longest in " + longest + " of " + mc);
-ok(longest / Math.max(1, mc) <= 0.2, "the right answer is clearly the longest in at most 20% of multiple choice (" + longest + "/" + mc + ")");
+if(mc) ok(longest / Math.max(1, mc) <= 0.2, "the right answer is clearly the longest in at most 20% of multiple choice (" + longest + "/" + mc + ")");
 if(tfAll >= 6) ok(tfTrue / tfAll >= 0.3 && tfTrue / tfAll <= 0.7, "true/false is balanced (" + tfTrue + "/" + tfAll + ")");
 APP.sections.forEach(function(s){
   var has = (perSec[s.id] || 0) + (s.checks || []).length;
-  if(!s.noQuiz) ok(has >= 4 || (APP.kinds || []).some(function(k){ return !k.when || k.when(s.id); }), "section " + s.id + " has practice (" + has + ")");
+  if(!s.noQuiz && (APP.hideTabs || []).indexOf("practice") < 0) ok(has >= 4 || (APP.kinds || []).some(function(k){ return !k.when || k.when(s.id); }), "section " + s.id + " has practice (" + has + ")");
 });
 
 /* question builders */
+if((APP.hideTabs || []).indexOf("practice") < 0){
 var secs = ["all"].concat(X.SEC_IDS);
 secs.forEach(function(sec){
   X.kindsFor(sec).forEach(function(k){
@@ -84,6 +85,7 @@ var full = X.practiceQuestions({sec:"all", n:15, kind:"all"});
 var spreadSecs = {}; full.forEach(function(q){ spreadSecs[q.s] = 1; });
 ok(Object.keys(spreadSecs).length >= Math.min(X.SEC_IDS.length, 5), "a 15-question mixed set visits most sections (" + Object.keys(spreadSecs).length + ")");
 
+}
 if(fs.existsSync(path.join(__dirname, "test-extra.js"))) require("./test-extra.js")(X, ok, strip, html);
 
 console.log(n + " checks, " + bad + " failed");
